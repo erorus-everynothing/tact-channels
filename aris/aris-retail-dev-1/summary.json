@@ -3,21 +3,21 @@
     {
       "armadilloKey": "",
       "branches": ["eu", "kr", "us"],
-      "build": {"name": "20261130-093850-hissing-okapi", "token": "7f4c19a0-ba63-456a-a02a-729d301c6cb6"},
-      "buildKey": "8fc51c0ffd7cdd5ceb0224d09edcefdb",
+      "build": {"name": "20261201-080140-vast-buffalo", "token": "1603c058-d41f-452b-8afd-bfc9247f5c56"},
+      "buildKey": "e30015c90c5049b1b63e3da947706c75",
       "cdnKeyFile": {"name": "blue/cdnkeys/4adf6e4e2fce0f7bc205acd77117c97d"},
-      "definition": "fb49141c5de9081ccb9114d13f813c91",
-      "keyRing": "5be8e36009793bc57d487564767fb45d",
-      "keyRingFile": {"name": "blue/keyrings/5be8e36009793bc57d487564767fb45d", "algorithm": "Armadillo"},
-      "lastModified": "2026-11-30T16:07:50.000Z",
+      "definition": "5a90d78fae507964e31483e02bf6da8e",
+      "keyRing": "a4893f2bb26faa39e05888b116adf363",
+      "keyRingFile": {"name": "blue/keyrings/a4893f2bb26faa39e05888b116adf363", "algorithm": "Armadillo"},
+      "lastModified": "2026-12-01T14:33:14.000Z",
       "path": "tpr/arisdev",
       "productConfig": {"cdnPath": "", "hash": "3bdd137c047e8e0a57b09a37c0b0203b"},
       "regions": [
         {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"},
         {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"}
       ],
-      "versionNumber": 547,
-      "versionString": "F575085FAFAA6F9887E4051D9B068B94"
+      "versionNumber": 548,
+      "versionString": "7F5727F288D2E987E00E80558BE9FAB2"
     }
   ],
   "infrastructure": false,

@@ -3,17 +3,17 @@
     {
       "armadilloKey": "",
       "branches": ["eu", "kr", "us"],
-      "build": {"name": "3366_Win64Client_0_1_0_event", "token": "e9296f25-20fc-4b24-a008-53f698653661"},
-      "buildKey": "880e5ed1cb38fa74985f9bf7d7fc6707",
+      "build": {"name": "3367_Win64Client_0_1_0_event", "token": "f9792799-a70a-4dc4-bfa3-a9e7fc47ab66"},
+      "buildKey": "f699a58feb454feef6590bee5598d77d",
       "cdnKeyFile": {"name": "blue/cdnkeys/8b35125b930d662972091be265aff45e"},
-      "definition": "c61f473b05e398aa26bd3e473540fff0",
+      "definition": "e2f041a347b55d8c18f7b1af304f6ffb",
       "keyRing": "",
-      "lastModified": "2026-12-01T00:24:21.000Z",
+      "lastModified": "2026-12-01T18:25:31.000Z",
       "path": "phobosevent/2",
       "productConfig": {"cdnPath": "", "hash": "d0e3fb0764174f563ceb30a61edf3540"},
       "regions": [{"branches": ["us"], "cdns": "b6fb48f95d9ca4d2ac083a8eaaab74e5"}],
       "versionNumber": 1,
-      "versionString": "00"
+      "versionString": "01"
     }
   ],
   "infrastructure": false,

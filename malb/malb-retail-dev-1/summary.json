@@ -3,20 +3,20 @@
     {
       "armadilloKey": "",
       "branches": ["eu", "kr", "us"],
-      "build": {"name": "Build_5831264Change_14021342Upload_5832203", "token": "b3706230-cca5-471d-b0a0-78d0f114d03f"},
-      "buildKey": "b7019a4c2a69053615c4e79ae576948b",
+      "build": {"name": "Build_5832351Change_14050533Upload_5832605", "token": "09dd3b17-b91b-4d10-a3e2-26a2b7968fb4"},
+      "buildKey": "0afabea2e2a3e4e9aea8f6395a526f35",
       "cdnKeyFile": {"name": "blue/cdnkeys/0bb31ba269202fe40b7adf1889b669b7"},
-      "definition": "34a5ff74fd9df0c440a0d02bc9f92258",
-      "keyRing": "8ace8a1dc5e5100cc1ea7d5ed0686d9d",
-      "keyRingFile": {"name": "blue/keyrings/8ace8a1dc5e5100cc1ea7d5ed0686d9d", "algorithm": "Armadillo"},
-      "lastModified": "2026-11-30T09:52:03.000Z",
+      "definition": "ff9ebff91a6af968cd2742f9ad21f3c4",
+      "keyRing": "776f4dd2ab636abd9032c2b3a1ac2892",
+      "keyRingFile": {"name": "blue/keyrings/776f4dd2ab636abd9032c2b3a1ac2892", "algorithm": "Armadillo"},
+      "lastModified": "2026-12-01T12:40:26.000Z",
       "path": "tpr/malbdev",
       "productConfig": {"cdnPath": "", "hash": "9d2daf6cd5fe746cd19e7551d1ce9db3"},
       "regions": [
         {"branches": ["eu"], "cdns": "ef36466b135e3931ea85bdcfaa44f3b5"},
         {"branches": ["us"], "cdns": "5262b99fc7196b32fadac2b99a0825f2"}
       ],
-      "versionNumber": 5831264,
+      "versionNumber": 5832351,
       "versionString": "2.5"
     }
   ],

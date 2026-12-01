@@ -1,11 +1,12 @@
 {
   "armadilloKey": "",
-  "build": {"name": "74043_Win64Client_3_2_4", "token": "aee00b2f-e48a-49ec-87c2-892225d1feb2"},
-  "buildKey": "9d970599d36ce8b76a6875702073b642",
+  "build": {"name": "74415_Win64Client_3_3_0_release", "token": "ffaa112c-986d-4dd2-8306-ff080e2dd327"},
+  "buildKey": "5f6ea9ba0fd524c06d97eeb730ec7e54",
   "cdnKeyFile": {"name": "blue/cdnkeys/3f99d14dc207c44852ca2ebd594dc77a"},
-  "definition": "dd553335edaa7bd0432ccebdced8ed4a",
-  "keyRing": "",
-  "lastModified": "2026-11-20T15:34:47.000Z",
+  "definition": "c37cf28ee4461de4a38e04ffc1b2cda0",
+  "keyRing": "411aca9df30363a42a81fdf0571f6e3f",
+  "keyRingFile": {"name": "blue/keyrings/411aca9df30363a42a81fdf0571f6e3f"},
+  "lastModified": "2026-12-01T17:01:12.000Z",
   "path": "tpr/fenris",
   "productConfig": {"cdnPath": "", "hash": "f5e8a99db3a9a2066620c7623cf085c2"},
   "regions": [
@@ -14,6 +15,6 @@
     {"branches": ["cn"], "cdns": "a8c298f28e96d5d12cc94fb166476e70"},
     {"branches": ["kr"], "cdns": "19345670e52b8e20d1c254ba2302fa8b"}
   ],
-  "versionNumber": 74043,
-  "versionString": "3.2.4.74043"
+  "versionNumber": 74415,
+  "versionString": "3.3.0.74415"
 }

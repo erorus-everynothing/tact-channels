@@ -3,12 +3,12 @@
     {
       "armadilloKey": "",
       "branches": ["cn", "eu", "kr", "sg", "tw", "us", "xx"],
-      "build": {"name": "WOW-71138patch12.1.7_PTR", "token": "f53c1f4b-dfbf-4d77-bad8-bcefec7d327f"},
-      "buildKey": "aa0645983c15994b824fc273cc32f285",
+      "build": {"name": "WOW-71238patch12.1.7_PTR", "token": "2f50b2f4-b883-4dcc-9574-ef0477ae1ad4"},
+      "buildKey": "f2bf66950c0915c656746ace89f91bd6",
       "cdnKeyFile": {"name": "blue/cdnkeys/e172cc2c85b22220ee27d32f0cc26ca5"},
-      "definition": "bbf31de5809e9c2696783d214d100437",
+      "definition": "d2dd9ad012042603e46d975402cafae6",
       "keyRing": "",
-      "lastModified": "2026-12-01T01:38:01.000Z",
+      "lastModified": "2026-12-01T21:49:01.000Z",
       "path": "tpr/wow",
       "productConfig": {"cdnPath": "", "hash": "8e1095475b945aa02fd3f2a2d22993b7"},
       "regions": [
@@ -17,8 +17,8 @@
         {"branches": ["cn"], "cdns": "3cc07b8abb8ad2f7349e2613d7fdad94"},
         {"branches": ["kr"], "cdns": "8967c799fa1e344e1b8dfe8d95e517fe"}
       ],
-      "versionNumber": 71138,
-      "versionString": "12.1.7.71138"
+      "versionNumber": 71238,
+      "versionString": "12.1.7.71238"
     }
   ],
   "infrastructure": false,

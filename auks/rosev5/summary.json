@@ -4,6 +4,27 @@
       "armadilloKey": "",
       "branches": ["eu"],
       "build": {
+        "name": "release_30250376_cod26_season2_signed_bnet_v5_dev_r3",
+        "token": "df2f6cb4-e545-4b54-b48b-6340ec68bc84"
+      },
+      "buildKey": "8469b6c41670f57ec5452068c9be7994",
+      "cdnKeyFile": {"name": "blue/cdnkeys/f9a5addc6c27f6edb9941f2ebb6d8e03"},
+      "definition": "d80a8863de597c6955be9e744c34aec2",
+      "keyRing": "",
+      "lastModified": "2026-12-01T21:24:00.000Z",
+      "path": "tpr/rosev",
+      "productConfig": {"cdnPath": "", "hash": "afdfd4c3eb0f264aa4e4c62129962d1c"},
+      "regions": [
+        {"branches": ["us"], "cdns": "ad298166bc8896ec90ad1cff7b693bd5"},
+        {"branches": ["eu"], "cdns": "084aea14e8342085ace15de6e8a53b72"}
+      ],
+      "versionNumber": 30228662,
+      "versionString": "0.0.0.30228662d"
+    },
+    {
+      "armadilloKey": "",
+      "branches": ["kr"],
+      "build": {
         "name": "release_30228662_cod26_season2_signed_bnet_v5_dev",
         "token": "c9497294-416f-4242-a2d9-60c130f859ac"
       },
@@ -23,34 +44,16 @@
     },
     {
       "armadilloKey": "",
-      "branches": ["kr"],
-      "build": {"name": "release_29648139_cod26_season1_bnet_v5_dev", "token": "57b3cca4-3803-43c8-9523-0080b75ee88c"},
-      "buildKey": "9dcb5ebd11b63a61b636002c46de05c7",
-      "cdnKeyFile": {"name": "blue/cdnkeys/f9a5addc6c27f6edb9941f2ebb6d8e03"},
-      "definition": "e23d71a207587ff13f0e0581cac638ba",
-      "keyRing": "",
-      "lastModified": "2026-11-20T15:37:54.000Z",
-      "path": "tpr/rosev",
-      "productConfig": {"cdnPath": "", "hash": "afdfd4c3eb0f264aa4e4c62129962d1c"},
-      "regions": [
-        {"branches": ["us"], "cdns": "ad298166bc8896ec90ad1cff7b693bd5"},
-        {"branches": ["eu"], "cdns": "084aea14e8342085ace15de6e8a53b72"}
-      ],
-      "versionNumber": 29648139,
-      "versionString": "0.0.1.29648139d"
-    },
-    {
-      "armadilloKey": "",
       "branches": ["us"],
       "build": {
-        "name": "release_30228662_cod26_season2_signed_bnet_v5_ship",
-        "token": "f8cc347d-7dab-41b9-885b-d8fa48a2d0a0"
+        "name": "release_30250376_cod26_season2_signed_bnet_v5_ship",
+        "token": "ad1790c4-4ee4-4e2e-87fa-45eeafc5642f"
       },
-      "buildKey": "a7b2df077a85c0ca61750a1dd46b62ff",
+      "buildKey": "3b7509934fbf9e4c0dd75be1366dd6ec",
       "cdnKeyFile": {"name": "blue/cdnkeys/f9a5addc6c27f6edb9941f2ebb6d8e03"},
-      "definition": "82e9676a446eac96dac2c4b88a4070da",
+      "definition": "e325907fbea749a4855c89b56b436752",
       "keyRing": "",
-      "lastModified": "2026-11-30T18:19:42.000Z",
+      "lastModified": "2026-12-01T21:24:01.000Z",
       "path": "tpr/rosev",
       "productConfig": {"cdnPath": "", "hash": "e222f2fc92e86cbdd37f778e9662d45f"},
       "regions": [

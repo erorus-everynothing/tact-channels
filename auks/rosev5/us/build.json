@@ -1,14 +1,14 @@
 {
   "armadilloKey": "",
   "build": {
-    "name": "release_30228662_cod26_season2_signed_bnet_v5_ship",
-    "token": "f8cc347d-7dab-41b9-885b-d8fa48a2d0a0"
+    "name": "release_30250376_cod26_season2_signed_bnet_v5_ship",
+    "token": "ad1790c4-4ee4-4e2e-87fa-45eeafc5642f"
   },
-  "buildKey": "a7b2df077a85c0ca61750a1dd46b62ff",
+  "buildKey": "3b7509934fbf9e4c0dd75be1366dd6ec",
   "cdnKeyFile": {"name": "blue/cdnkeys/f9a5addc6c27f6edb9941f2ebb6d8e03"},
-  "definition": "82e9676a446eac96dac2c4b88a4070da",
+  "definition": "e325907fbea749a4855c89b56b436752",
   "keyRing": "",
-  "lastModified": "2026-11-30T18:19:42.000Z",
+  "lastModified": "2026-12-01T21:24:01.000Z",
   "path": "tpr/rosev",
   "productConfig": {"cdnPath": "", "hash": "e222f2fc92e86cbdd37f778e9662d45f"},
   "regions": [

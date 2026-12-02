@@ -1,18 +1,18 @@
 {
   "armadilloKey": "",
-  "build": {"name": "Arkansas_3924202", "token": "6357349b-2d45-44a0-9011-7cedf8f89286"},
-  "buildKey": "8ee66453e30d2b3f762c87ae7e9fb2cd",
+  "build": {"name": "Arkansas_4093225", "token": "070c9144-fe0d-4fb4-87c5-d2cddd916dfa"},
+  "buildKey": "a29171b8754e72251a4b026dac29c2b8",
   "cdnKeyFile": {"name": "blue/cdnkeys/b616f220950d8c685587fd3d4fcdd25c"},
-  "definition": "19e8141c842d4a451b8f166093cde32f",
-  "keyRing": "d742d0c12282c626c958c0f83675f769",
-  "keyRingFile": {"name": "blue/keyrings/d742d0c12282c626c958c0f83675f769", "algorithm": "Armadillo"},
-  "lastModified": "2026-11-20T15:33:19.000Z",
+  "definition": "9d47227a954511edd44a7c50ac41662a",
+  "keyRing": "ba653ae8fba408879af6cc0b36912716",
+  "keyRingFile": {"name": "blue/keyrings/ba653ae8fba408879af6cc0b36912716", "algorithm": "Armadillo"},
+  "lastModified": "2026-12-02T14:52:42.000Z",
   "path": "tpr/arkrc",
-  "productConfig": {"cdnPath": "", "hash": "b6aa7809029c3c37383ae3dd6007367a"},
+  "productConfig": {"cdnPath": "", "hash": "ae2690d6928ee90f4e79f65c141ec6cb"},
   "regions": [
     {"branches": ["us"], "cdns": "b6fb48f95d9ca4d2ac083a8eaaab74e5"},
     {"branches": ["eu"], "cdns": "87a06f78212104fe1a98f84f0157ff50"}
   ],
-  "versionNumber": 2994920,
-  "versionString": "1.2.0.1"
+  "versionNumber": 3283534,
+  "versionString": "2.1.0.0"
 }

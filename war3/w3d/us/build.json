@@ -1,11 +1,11 @@
 {
   "armadilloKey": "",
-  "build": {"name": "3.0.1.24428-live-dev", "token": "2b8e606d-b63c-4638-b8d4-f48f3b20c910"},
-  "buildKey": "3b7b008145b7a2cce4112353a9cca501",
+  "build": {"name": "3.0.1.24433-live-dev", "token": "137c7516-b26f-4169-98bd-939f73dd5898"},
+  "buildKey": "eac49ecb4a775225f9570b0a9743dc3b",
   "cdnKeyFile": {"name": "blue/cdnkeys/c3bdf2cfe733b9d488daefb7030ad935"},
-  "definition": "1d78435dc456e39d01550bdff96edab4",
+  "definition": "11020bd9b47ee80c4d83c6eb6fddc79c",
   "keyRing": "",
-  "lastModified": "2026-11-27T23:31:40.000Z",
+  "lastModified": "2026-12-02T01:18:12.000Z",
   "path": "tpr/war3-live-dev/",
   "productConfig": {"cdnPath": "", "hash": "979aa7477e04827d0dbd381816302dc7"},
   "regions": [
@@ -13,6 +13,6 @@
     {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"},
     {"branches": ["kr"], "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"}
   ],
-  "versionNumber": 24428,
-  "versionString": "3.0.1.24428"
+  "versionNumber": 24433,
+  "versionString": "3.0.1.24433"
 }

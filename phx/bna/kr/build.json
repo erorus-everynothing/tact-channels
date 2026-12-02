@@ -1,11 +1,11 @@
 {
   "armadilloKey": "",
-  "build": {"name": "17986_release_2.53.8", "token": "b13c49a2-051c-49ce-9690-afd38dbaf3d3"},
-  "buildKey": "4b9c77d7485667dd03c1582a0ff2bc20",
+  "build": {"name": "18074_release_2.54.0", "token": "0449a774-7884-453d-89cc-c9b50e7683cd"},
+  "buildKey": "2da55ff6fe1963f09db045825de757dd",
   "cdnKeyFile": {"name": "blue/cdnkeys/e2e61f3d31d4822b4253c472a57c5569"},
-  "definition": "dcc6215b87c065f5d09ab6462680eae1",
+  "definition": "37a0764c8f9b631abbcec3f57a320fea",
   "keyRing": "",
-  "lastModified": "2026-11-20T15:33:53.000Z",
+  "lastModified": "2026-12-02T23:08:51.000Z",
   "path": "tpr/bnt002",
   "productConfig": {"cdnPath": "", "hash": "c9dc6de3a629d80327fc6e96256dd19e"},
   "regions": [
@@ -14,6 +14,6 @@
     {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"},
     {"branches": ["kr"], "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"}
   ],
-  "versionNumber": 17986,
-  "versionString": "2.53.8.17986"
+  "versionNumber": 18074,
+  "versionString": "2.54.0.18074"
 }

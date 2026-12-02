@@ -1,14 +1,14 @@
 {
   "armadilloKey": "",
   "build": {
-    "name": "etu_29836004_cod26_season1_0_1_signed_bnet_r_esp_ship",
-    "token": "c4bfc049-b741-4420-92f9-77f852bb6c9c"
+    "name": "release_30137993_cod26_season1_5_signed_bnet_r_esp_ship",
+    "token": "4b9581ec-227c-4161-948c-84a07bb72ec5"
   },
-  "buildKey": "3ee5b49ebbb8c00b097f6fd4e4a9c970",
+  "buildKey": "d7577bff13ac9ae18793a02383b7d798",
   "cdnKeyFile": {"name": "blue/cdnkeys/bc437f12d62fa5f9b95af0469067c118"},
-  "definition": "63d6720850793e8a47f407a7d6c109b4",
+  "definition": "34ee2d216bee99687188c571ff9eb1bf",
   "keyRing": "",
-  "lastModified": "2026-11-20T15:33:23.000Z",
+  "lastModified": "2026-12-02T19:30:59.000Z",
   "path": "tpr/auks",
   "productConfig": {"cdnPath": "", "hash": "c3a344c3a44704aef882e293c9e4fc66"},
   "regions": [
@@ -16,6 +16,6 @@
     {"branches": ["us"], "cdns": "8ba8fd31ff5c56864770fe5fe5f42d01"},
     {"branches": ["kr"], "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"}
   ],
-  "versionNumber": 29836004,
-  "versionString": "4.2.1.29836004cc"
+  "versionNumber": 30137993,
+  "versionString": "4.3.0.30137993cc"
 }

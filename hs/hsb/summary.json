@@ -11,6 +11,7 @@
         "android_onestore",
         "cn",
         "eu",
+        "ios",
         "ios_cn",
         "kr",
         "us"
@@ -31,26 +32,6 @@
       ],
       "versionNumber": 258741,
       "versionString": "37.2.0.258741"
-    },
-    {
-      "armadilloKey": "",
-      "branches": ["ios"],
-      "build": {"name": "256589_37.0.2", "token": "e69ef217-9c65-a42a-2f18-31d0fb36e5c4"},
-      "buildKey": "db9bf1be15b694c65a3d16cf89c85b75",
-      "cdnKeyFile": {"name": "blue/cdnkeys/724ae97eb40db38a33fda7791a18ab0c"},
-      "definition": "b48d211b95841ac5aa84bcf3254c9012",
-      "keyRing": "",
-      "lastModified": "2026-11-20T15:35:26.000Z",
-      "path": "tpr/hs",
-      "productConfig": {"cdnPath": "", "hash": "2956fba9063a9c84784f1ed7a566fbe0"},
-      "regions": [
-        {"branches": ["tw", "us"], "cdns": "919646d723f2fff72418101b1223ddb0"},
-        {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"},
-        {"branches": ["kr"], "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"},
-        {"branches": ["cn"], "cdns": "3b1ed235e69dc0bab6b9d3a760e77297"}
-      ],
-      "versionNumber": 256589,
-      "versionString": "37.0.2.256589.255790"
     }
   ],
   "infrastructure": false,

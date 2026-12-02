@@ -3,11 +3,11 @@
   "build": {"name": "release_30273607_cod25_sep_tu18_bnet_v1_dev", "token": "38ba2f69-35ec-4a57-9b67-59a301ab2e78"},
   "buildKey": "f2844e2a510f1a90cf22095eea7e5440",
   "cdnKeyFile": {"name": "blue/cdnkeys/a900e87b573ec805814195fe918300e9"},
-  "definition": "3951cd243ea960818c4fd3183380e4d0",
+  "definition": "cc1a64e01ce0a19dfde8f7a29312b4bf",
   "keyRing": "",
-  "lastModified": "2026-12-02T15:02:14.000Z",
+  "lastModified": "2026-12-02T15:03:01.000Z",
   "path": "tpr/sagev",
-  "productConfig": {"cdnPath": "", "hash": "9498f08a64c5605a50c2723573aed7b5"},
+  "productConfig": {"cdnPath": "", "hash": "ca715ccfb1b6866529e0049f82ff3219"},
   "regions": [
     {"branches": ["eu"], "cdns": "c9be44881e46a1d0ef01aef1604e192b"},
     {"branches": ["us"], "cdns": "d8a796bebbc426f10aebec716253825a"}

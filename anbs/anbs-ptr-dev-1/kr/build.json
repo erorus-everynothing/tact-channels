@@ -1,18 +1,18 @@
 {
   "armadilloKey": "",
-  "build": {"name": "4012595_515_Gamescom_row", "token": "5b70df90-b6e1-4ac2-854c-723730ae4251"},
-  "buildKey": "d2d5a42f8afc20a17bf40e5b686d1a5c",
+  "build": {"name": "4039976_520_Gamescom_row", "token": "9955f11f-4abe-42e7-a5ed-d7d04e7e8399"},
+  "buildKey": "9edf5574a8c391fcc08958da304827c8",
   "cdnKeyFile": {"name": "blue/cdnkeys/4cc4ba1145a9d7f64d49938d19e86d5d"},
-  "definition": "ef0bd88422a80c2f7d359c1d32a655e7",
-  "keyRing": "592442da17fe66617fdf9db9a60de4c7",
-  "keyRingFile": {"name": "blue/keyrings/592442da17fe66617fdf9db9a60de4c7", "algorithm": "Armadillo"},
-  "lastModified": "2026-11-25T19:10:02.000Z",
+  "definition": "a0bd142dd4b575808cdd1453d14dcdd5",
+  "keyRing": "e9bb493fbdeb8ed0c6bd7391d3949359",
+  "keyRingFile": {"name": "blue/keyrings/e9bb493fbdeb8ed0c6bd7391d3949359", "algorithm": "Armadillo"},
+  "lastModified": "2026-12-03T18:46:31.000Z",
   "path": "tpr/anbsdevbm",
   "productConfig": {"cdnPath": "", "hash": "b60fc57eadea462140d0d672613e895c"},
   "regions": [
     {"branches": ["eu"], "cdns": "87a06f78212104fe1a98f84f0157ff50"},
     {"branches": ["us"], "cdns": "b6fb48f95d9ca4d2ac083a8eaaab74e5"}
   ],
-  "versionNumber": 4012595,
-  "versionString": "5.1.5.4012595"
+  "versionNumber": 4039976,
+  "versionString": "5.2.0.4039976"
 }

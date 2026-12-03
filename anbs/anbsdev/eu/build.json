@@ -1,14 +1,14 @@
 {
   "armadilloKey": "",
-  "build": {"name": "4012483_514_dev_tact_row", "token": "81c6eb2c-db11-4cbb-965c-1a6eba67933d"},
-  "buildKey": "1da5083c0f64b616afe7a6a79e75cd42",
+  "build": {"name": "4036212_515_dev_tact_row", "token": "18a16da3-0845-4d4e-875d-f02a6aad60ef"},
+  "buildKey": "952be3ff62f57d70ad9328a7382a4304",
   "cdnKeyFile": {"name": "blue/cdnkeys/e5ba99441ac6a601707b2df618a9110a"},
-  "definition": "cd6a565cbe8a4e052aff45a9ef563223",
+  "definition": "fd9f3773e042a769da80e1fb1b161d1e",
   "keyRing": "",
-  "lastModified": "2026-11-26T09:05:50.000Z",
+  "lastModified": "2026-12-03T12:42:49.000Z",
   "path": "tpr/anbsdev",
   "productConfig": {"cdnPath": "", "hash": "a27720069328eaf95569fe3f4c5a02fa"},
   "regions": [{"branches": ["eu", "us"], "cdns": "b6fb48f95d9ca4d2ac083a8eaaab74e5"}],
-  "versionNumber": 4012483,
-  "versionString": "5.1.4.4012483"
+  "versionNumber": 4036212,
+  "versionString": "5.1.5.4036212"
 }

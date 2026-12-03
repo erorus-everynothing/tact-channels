@@ -1,10 +1,10 @@
 {
   "path": "blue/",
   "public": {
-    "channel": "4e9d983c24c7005899840d69527395de"
+    "channel": "f521f97c436a73e7c06cbecbed40e417"
   },
-  "lastModified": "2026-12-03T21:20:29.000Z",
-  "pointerLastModified": "2026-12-03T21:20:31.000Z",
+  "lastModified": "2026-12-03T21:23:11.000Z",
+  "pointerLastModified": "2026-12-03T21:23:14.000Z",
   "products": {
     "agent": [
       "agent",
@@ -415,7 +415,6 @@
     "hs": [
       "hsb",
       "hsdev",
-      "hse1",
       "hsrc"
     ],
     "lazr": [

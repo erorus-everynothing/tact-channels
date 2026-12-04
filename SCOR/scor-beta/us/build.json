@@ -1,11 +1,11 @@
 {
   "armadilloKey": "",
-  "build": {"name": "SeaOfThievesInsider_1.154.1072.0", "token": "560808f2-13eb-49f3-a975-f9899b751fc1"},
-  "buildKey": "74676e97bdfddc434496c0925dc56abf",
+  "build": {"name": "SeaOfThievesInsider_1.154.2428.0", "token": "85431dc6-61f4-43a3-bf0c-5a80159ddab1"},
+  "buildKey": "3a2ca52b8188d49baf133db826794550",
   "cdnKeyFile": {"name": "blue/cdnkeys/4f0d3583f0fbba7930e54115c11eb976"},
-  "definition": "6d75bbc849b2aa1ecc13850bd0d2a393",
+  "definition": "48b03dfa29e822fa03992a1f8bdf65c9",
   "keyRing": "",
-  "lastModified": "2026-12-01T10:09:51.000Z",
+  "lastModified": "2026-12-04T10:06:32.000Z",
   "path": "tpr/scor",
   "productConfig": {"cdnPath": "", "hash": "f5fbe84c6b975d34bdc93e3ccdff63c4"},
   "regions": [
@@ -13,6 +13,6 @@
     {"branches": ["kr"], "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"},
     {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"}
   ],
-  "versionNumber": 1541072,
-  "versionString": "1.154.1072.0"
+  "versionNumber": 1542428,
+  "versionString": "1.154.2428.0"
 }

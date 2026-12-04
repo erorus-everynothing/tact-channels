@@ -1,11 +1,11 @@
 {
   "armadilloKey": "",
-  "build": {"name": "WOW-71263patch12.1.7_Vendor2", "token": "3fef5d24-1005-4e2c-bfe8-9863f7f02668"},
-  "buildKey": "544b1d3820a61f5a1bc09e215b7cfb10",
+  "build": {"name": "WOW-71295patch12.2.0_Vendor2", "token": "c7476a9f-12fc-4fd8-a886-296600ea1cfc"},
+  "buildKey": "c9eb6e718f571cb777db8bb0364fb9d4",
   "cdnKeyFile": {"name": "blue/cdnkeys/99e1b8c5c0949f6b4f7f17f9481deed5"},
-  "definition": "71124c0d82d2f767ca3d0a1a5907504b",
+  "definition": "98273b35f31344ffaeea4ae412c24253",
   "keyRing": "",
-  "lastModified": "2026-12-03T20:03:11.000Z",
+  "lastModified": "2026-12-04T20:01:51.000Z",
   "path": "tpr/wowv",
   "productConfig": {"cdnPath": "", "hash": "6a8f97104dd4d4c8a14599c289329656"},
   "regions": [
@@ -13,6 +13,6 @@
     {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"},
     {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"}
   ],
-  "versionNumber": 71263,
-  "versionString": "12.1.7.71263"
+  "versionNumber": 71295,
+  "versionString": "12.2.0.71295"
 }

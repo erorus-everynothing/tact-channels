@@ -1,17 +1,17 @@
 {
   "armadilloKey": "",
-  "build": {"name": "release_30273607_cod25_sep_tu18_bnet_v1_dev", "token": "38ba2f69-35ec-4a57-9b67-59a301ab2e78"},
-  "buildKey": "f2844e2a510f1a90cf22095eea7e5440",
+  "build": {"name": "release_30318229_cod25_sep_tu18_bnet_v1_dev", "token": "41c1a982-e674-429e-b53f-866a94b19059"},
+  "buildKey": "5abc0c9aee772b523cf0a248b6924133",
   "cdnKeyFile": {"name": "blue/cdnkeys/a900e87b573ec805814195fe918300e9"},
-  "definition": "cc1a64e01ce0a19dfde8f7a29312b4bf",
+  "definition": "ca0c60de2e61866ed964011f012c9221",
   "keyRing": "",
-  "lastModified": "2026-12-02T15:03:01.000Z",
+  "lastModified": "2026-12-04T16:26:30.000Z",
   "path": "tpr/sagev",
   "productConfig": {"cdnPath": "", "hash": "ca715ccfb1b6866529e0049f82ff3219"},
   "regions": [
     {"branches": ["eu"], "cdns": "c9be44881e46a1d0ef01aef1604e192b"},
     {"branches": ["us"], "cdns": "d8a796bebbc426f10aebec716253825a"}
   ],
-  "versionNumber": 30273607,
-  "versionString": "0.0.0.30273607d"
+  "versionNumber": 30318229,
+  "versionString": "0.0.0.30318229d"
 }

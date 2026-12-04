@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "B98785", "token": "df275c01-ff13-4211-8bcf-318739e64595"},
   "buildKey": "4e1fa2fae363e4c561fa8b038970389b",
-  "cdnKeyFile": {"name": "blue/cdnkeys/504f7842166f5495aa7607f901d2cad2"},
-  "definition": "9e7f738da3699b22d4731c2afb59ff31",
+  "cdnKeyFile": {"name": "green/cdnkeys/504f7842166f5495aa7607f901d2cad2"},
+  "definition": "c752bb71adaebe2097cf293e5e2e5fd9",
   "keyRing": "",
-  "lastModified": "2026-11-26T01:37:00.000Z",
+  "lastModified": "2026-12-04T23:03:58.000Z",
   "path": "tpr/Hero-Live-a",
   "productConfig": {"cdnPath": "", "hash": "a0c5874544505acfa8952db0b0a4e48f"},
   "regions": [

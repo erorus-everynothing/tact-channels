@@ -5,10 +5,10 @@
       "branches": ["eu"],
       "build": {"name": "release_29668454_cod26_season1_bnet_v15_dev", "token": "4b9f12ee-d24c-45d7-bf12-5dcf5829b258"},
       "buildKey": "edf8ce11f74d0f00032942c4845d4bcc",
-      "cdnKeyFile": {"name": "blue/cdnkeys/05a3a81912a6723cad0fe31a0052506c"},
-      "definition": "67719f310efde5e8b5cae01e836fbd78",
+      "cdnKeyFile": {"name": "green/cdnkeys/05a3a81912a6723cad0fe31a0052506c"},
+      "definition": "f382bb85175097f86b09a4a180df43b7",
       "keyRing": "",
-      "lastModified": "2026-11-20T15:37:36.000Z",
+      "lastModified": "2026-12-04T23:06:37.000Z",
       "path": "tpr/rosev",
       "productConfig": {"cdnPath": "", "hash": "a2f13cd75926d2456410028c047fe7fb"},
       "regions": [
@@ -26,10 +26,10 @@
         "token": "d75a1673-259e-43ff-a572-bb279b56eb69"
       },
       "buildKey": "ccfdc7aca085a9410b3e03be0a8bb9bd",
-      "cdnKeyFile": {"name": "blue/cdnkeys/05a3a81912a6723cad0fe31a0052506c"},
-      "definition": "aa9c7557bc1a2ed17a056eaa5916956d",
+      "cdnKeyFile": {"name": "green/cdnkeys/05a3a81912a6723cad0fe31a0052506c"},
+      "definition": "50c9bd55c34c6c55430bc055973fc138",
       "keyRing": "",
-      "lastModified": "2026-11-20T15:37:36.000Z",
+      "lastModified": "2026-12-04T23:06:38.000Z",
       "path": "tpr/rosev",
       "productConfig": {"cdnPath": "", "hash": "a2f13cd75926d2456410028c047fe7fb"},
       "regions": [
@@ -47,10 +47,10 @@
         "token": "217e4a9e-d85e-4d21-8120-e037804fd782"
       },
       "buildKey": "1d98affb92ceee4ffcbacc5c9c8ec178",
-      "cdnKeyFile": {"name": "blue/cdnkeys/05a3a81912a6723cad0fe31a0052506c"},
-      "definition": "88cc2e380cca7a053a10b5c5d6f2ab96",
+      "cdnKeyFile": {"name": "green/cdnkeys/05a3a81912a6723cad0fe31a0052506c"},
+      "definition": "487d6ef10582f9a8c6c476f9c3b7a7d2",
       "keyRing": "",
-      "lastModified": "2026-12-01T21:42:51.000Z",
+      "lastModified": "2026-12-04T23:06:38.000Z",
       "path": "tpr/rosev",
       "productConfig": {"cdnPath": "", "hash": "a2f13cd75926d2456410028c047fe7fb"},
       "regions": [

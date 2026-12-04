@@ -5,10 +5,10 @@
       "branches": ["us"],
       "build": {"name": "release_30246870_kra_ms_q4_26_bnet_v5_dev", "token": "0108a8d5-6a80-4196-ac5e-4fb4e4532d0c"},
       "buildKey": "f19ec533bced0578bd2c49d004cd953f",
-      "cdnKeyFile": {"name": "blue/cdnkeys/d92132d47d8ebb71ea333be83def12a3"},
-      "definition": "0415fc3bea671cf832d91e479fc8629e",
+      "cdnKeyFile": {"name": "green/cdnkeys/d92132d47d8ebb71ea333be83def12a3"},
+      "definition": "80a7c801a3a483cee1df396715935601",
       "keyRing": "",
-      "lastModified": "2026-12-01T15:07:10.000Z",
+      "lastModified": "2026-12-04T23:04:09.000Z",
       "path": "tpr/kelpv",
       "productConfig": {"cdnPath": "", "hash": "94ac25ab3386d9ae4bf1e8c0335a0206"},
       "regions": [

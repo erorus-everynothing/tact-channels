@@ -5,10 +5,10 @@
     "token": "5d93fbc8-43bf-4101-b95a-52202cd0e2f9"
   },
   "buildKey": "739c45ae25e093ae8de87218df9f8ff1",
-  "cdnKeyFile": {"name": "blue/cdnkeys/f9a5addc6c27f6edb9941f2ebb6d8e03"},
-  "definition": "fffe4bb32fff094f394f8946eb331779",
+  "cdnKeyFile": {"name": "green/cdnkeys/f9a5addc6c27f6edb9941f2ebb6d8e03"},
+  "definition": "9a586e28d65090d075f8153785688fb2",
   "keyRing": "",
-  "lastModified": "2026-12-04T19:26:41.000Z",
+  "lastModified": "2026-12-04T23:06:58.000Z",
   "path": "tpr/rosev",
   "productConfig": {"cdnPath": "", "hash": "e222f2fc92e86cbdd37f778e9662d45f"},
   "regions": [

@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "WOW-71286patch12.2.0_NEVendor1", "token": "ec16cf73-ddf3-4510-9d30-9ed7632885e0"},
   "buildKey": "75cfe5224b38e03e737f7ab33ac023ad",
-  "cdnKeyFile": {"name": "blue/cdnkeys/cc2be21c3738f85760e42dda3378f041"},
-  "definition": "3cbc6e6ef88d7b832bb1e1c0850354e2",
+  "cdnKeyFile": {"name": "green/cdnkeys/cc2be21c3738f85760e42dda3378f041"},
+  "definition": "4080726b73fe187fb670d99778108d11",
   "keyRing": "",
-  "lastModified": "2026-12-03T23:33:11.000Z",
+  "lastModified": "2026-12-04T23:08:28.000Z",
   "path": "tpr/wowvcn",
   "productConfig": {"cdnPath": "", "hash": "9e2f1e9974a90cdfe16c95f38043c6c6"},
   "regions": [

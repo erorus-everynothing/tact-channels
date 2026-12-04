@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "WOW-71091patch1.60.1_NEVendor12", "token": "36a7990d-6b4c-4b33-9fb5-862a4292cfc5"},
   "buildKey": "dfda196706bf72b9d120bb1d0de31f7d",
-  "cdnKeyFile": {"name": "blue/cdnkeys/c836a922db938bb401a931a9b9937460"},
-  "definition": "ed24a3845d3b3236af39789abe149342",
+  "cdnKeyFile": {"name": "green/cdnkeys/c836a922db938bb401a931a9b9937460"},
+  "definition": "36dafe57b9931af2e584b39d04000451",
   "keyRing": "",
-  "lastModified": "2026-11-24T04:34:20.000Z",
+  "lastModified": "2026-12-04T23:08:30.000Z",
   "path": "tpr/wowvcn",
   "productConfig": {"cdnPath": "", "hash": "2dbc72ef87ca27a45a8c6929687dfc7f"},
   "regions": [

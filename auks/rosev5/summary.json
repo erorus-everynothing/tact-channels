@@ -8,10 +8,10 @@
         "token": "fe885191-d063-4156-8f12-ffe2634239f1"
       },
       "buildKey": "bb2b7ff50224ee9758b6cf64fa4617ca",
-      "cdnKeyFile": {"name": "blue/cdnkeys/f9a5addc6c27f6edb9941f2ebb6d8e03"},
-      "definition": "2a3a921d3bdd053117e04b76ba84114b",
+      "cdnKeyFile": {"name": "green/cdnkeys/f9a5addc6c27f6edb9941f2ebb6d8e03"},
+      "definition": "4ae11f535933791865a006da8f0ef312",
       "keyRing": "",
-      "lastModified": "2026-12-04T21:36:01.000Z",
+      "lastModified": "2026-12-04T23:06:57.000Z",
       "path": "tpr/rosev",
       "productConfig": {"cdnPath": "", "hash": "afdfd4c3eb0f264aa4e4c62129962d1c"},
       "regions": [
@@ -29,10 +29,10 @@
         "token": "cb673173-e455-4bfd-ad05-a4f76e814892"
       },
       "buildKey": "c82930ca1c9bc470337994658e7f7671",
-      "cdnKeyFile": {"name": "blue/cdnkeys/f9a5addc6c27f6edb9941f2ebb6d8e03"},
-      "definition": "b801ce9fcef9387cae75d8b708305191",
+      "cdnKeyFile": {"name": "green/cdnkeys/f9a5addc6c27f6edb9941f2ebb6d8e03"},
+      "definition": "d00440013f02456e0310296037fb2b5b",
       "keyRing": "",
-      "lastModified": "2026-12-03T19:16:31.000Z",
+      "lastModified": "2026-12-04T23:06:58.000Z",
       "path": "tpr/rosev",
       "productConfig": {"cdnPath": "", "hash": "afdfd4c3eb0f264aa4e4c62129962d1c"},
       "regions": [
@@ -50,10 +50,10 @@
         "token": "5d93fbc8-43bf-4101-b95a-52202cd0e2f9"
       },
       "buildKey": "739c45ae25e093ae8de87218df9f8ff1",
-      "cdnKeyFile": {"name": "blue/cdnkeys/f9a5addc6c27f6edb9941f2ebb6d8e03"},
-      "definition": "fffe4bb32fff094f394f8946eb331779",
+      "cdnKeyFile": {"name": "green/cdnkeys/f9a5addc6c27f6edb9941f2ebb6d8e03"},
+      "definition": "9a586e28d65090d075f8153785688fb2",
       "keyRing": "",
-      "lastModified": "2026-12-04T19:26:41.000Z",
+      "lastModified": "2026-12-04T23:06:58.000Z",
       "path": "tpr/rosev",
       "productConfig": {"cdnPath": "", "hash": "e222f2fc92e86cbdd37f778e9662d45f"},
       "regions": [

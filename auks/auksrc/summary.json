@@ -8,10 +8,10 @@
         "token": "a268feb3-ebee-4190-8732-2e3b55047ba4"
       },
       "buildKey": "5a1c0338a9936924336ac18067e8b38a",
-      "cdnKeyFile": {"name": "blue/cdnkeys/a2edaf1e1339ff7aeb14dc1a103c5d0b"},
-      "definition": "fd9ca02f714c8d38c871df570520ad03",
+      "cdnKeyFile": {"name": "green/cdnkeys/a2edaf1e1339ff7aeb14dc1a103c5d0b"},
+      "definition": "8f64f60653fceb2f26fafd74cfed536e",
       "keyRing": "",
-      "lastModified": "2026-11-24T00:15:09.000Z",
+      "lastModified": "2026-12-04T23:01:38.000Z",
       "path": "tpr/aukslrc",
       "productConfig": {"cdnPath": "", "hash": "a0c20d42ed9932710660cff55b94c3d3"},
       "regions": [
@@ -32,10 +32,10 @@
         "token": "bf27dda3-1bbf-4a13-a4ce-3b55b5f0196b"
       },
       "buildKey": "32f6bc006bc24a38874fee6cb15276b9",
-      "cdnKeyFile": {"name": "blue/cdnkeys/969344bc336bd4c4aa50a660c3bfb2ff"},
-      "definition": "db5f7467a81b43ed22def200bf8f04d4",
+      "cdnKeyFile": {"name": "green/cdnkeys/969344bc336bd4c4aa50a660c3bfb2ff"},
+      "definition": "7b2df22894c3fbb65fe415bc99ae6401",
       "keyRing": "",
-      "lastModified": "2026-11-20T15:33:24.000Z",
+      "lastModified": "2026-12-04T23:01:38.000Z",
       "path": "tpr/aukslrc",
       "productConfig": {"cdnPath": "", "hash": "b43823a3929fdd62500b56346f2010a1"},
       "regions": [

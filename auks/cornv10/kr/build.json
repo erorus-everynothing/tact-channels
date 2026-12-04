@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "trunk_30160778_zul_full_bnet_v10_dev", "token": "5e681fe8-1b7f-4267-85c8-2e6456a3a635"},
   "buildKey": "584e895f4d8ca0023d0f6e1be0482e5d",
-  "cdnKeyFile": {"name": "blue/cdnkeys/972470f7d64690df041fd24457b9fff7"},
-  "definition": "c54f054d909077ff7d4a6030d7815744",
+  "cdnKeyFile": {"name": "green/cdnkeys/972470f7d64690df041fd24457b9fff7"},
+  "definition": "396f74fb3533812e2cbdb03bd1abac9c",
   "keyRing": "",
-  "lastModified": "2026-11-24T15:55:20.000Z",
+  "lastModified": "2026-12-04T23:03:04.000Z",
   "path": "tpr/cornv",
   "productConfig": {"cdnPath": "", "hash": "d401bc29fd2ffaa25df7c24da92b75ce"},
   "regions": [

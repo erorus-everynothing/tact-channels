@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "WOW-71089patch5.5.4_ClassicRetail", "token": "b36a45ce-88ae-4022-a3f1-4bed107d9f61"},
   "buildKey": "1565bb08be2b1a8c181f7d471b3653fb",
-  "cdnKeyFile": {"name": "blue/cdnkeys/9a62c5efbaf5da27f5df7410b154e8c6"},
-  "definition": "a5821ca7914aa42c1929f60089313417",
+  "cdnKeyFile": {"name": "green/cdnkeys/9a62c5efbaf5da27f5df7410b154e8c6"},
+  "definition": "681f4cd4fdcd24cd02d71ea262029409",
   "keyRing": "",
-  "lastModified": "2026-11-24T01:08:21.000Z",
+  "lastModified": "2026-12-04T23:08:19.000Z",
   "path": "tpr/wow",
   "productConfig": {"cdnPath": "", "hash": "f337a1b6ece3dacf3ec807287f3c2aa6"},
   "regions": [

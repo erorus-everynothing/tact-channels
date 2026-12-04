@@ -8,10 +8,10 @@
         "token": "c3d5d56a-c786-4aaa-89dc-a025a25af777"
       },
       "buildKey": "d9379fbf3bf55349c563b897bb75ad0c",
-      "cdnKeyFile": {"name": "blue/cdnkeys/c5744249472229918c91dd9f4a291dc0"},
-      "definition": "7bc3200ba9d8a815d4b9c149e299fa25",
+      "cdnKeyFile": {"name": "green/cdnkeys/c5744249472229918c91dd9f4a291dc0"},
+      "definition": "e9da5d29988a52f4861381b573820de5",
       "keyRing": "",
-      "lastModified": "2026-12-03T20:13:00.000Z",
+      "lastModified": "2026-12-04T23:06:40.000Z",
       "path": "tpr/rosev",
       "productConfig": {"cdnPath": "", "hash": "9eea1c28c85dc0ec15da5cbe14c4bf08"},
       "regions": [
@@ -26,10 +26,10 @@
       "branches": ["kr"],
       "build": {"name": "trunk_30275616_rex_br_br_all_bnet_v17_dev", "token": "47004733-c433-40cb-817c-ca836337ba64"},
       "buildKey": "05c521efd9744c2f97bba630af85a99e",
-      "cdnKeyFile": {"name": "blue/cdnkeys/c5744249472229918c91dd9f4a291dc0"},
-      "definition": "6f6672cd69c7643843f1f2a15c0baa87",
+      "cdnKeyFile": {"name": "green/cdnkeys/c5744249472229918c91dd9f4a291dc0"},
+      "definition": "8ef0967a3584b12c0e227bfba135addb",
       "keyRing": "",
-      "lastModified": "2026-12-02T17:26:20.000Z",
+      "lastModified": "2026-12-04T23:06:40.000Z",
       "path": "tpr/rosev",
       "productConfig": {"cdnPath": "", "hash": "9eea1c28c85dc0ec15da5cbe14c4bf08"},
       "regions": [
@@ -47,10 +47,10 @@
         "token": "55e8be16-a6e5-49e5-b94f-fccea3f5b35c"
       },
       "buildKey": "4bc588c69fad04956053329002e7a3c5",
-      "cdnKeyFile": {"name": "blue/cdnkeys/c5744249472229918c91dd9f4a291dc0"},
-      "definition": "37e29aabcc939a06d6daa63f57f92e51",
+      "cdnKeyFile": {"name": "green/cdnkeys/c5744249472229918c91dd9f4a291dc0"},
+      "definition": "1eb21a774e936c810e561788adbe5092",
       "keyRing": "",
-      "lastModified": "2026-12-03T15:01:20.000Z",
+      "lastModified": "2026-12-04T23:06:40.000Z",
       "path": "tpr/rosev",
       "productConfig": {"cdnPath": "", "hash": "9eea1c28c85dc0ec15da5cbe14c4bf08"},
       "regions": [

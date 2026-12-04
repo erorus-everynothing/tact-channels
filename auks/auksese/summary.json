@@ -8,10 +8,10 @@
         "token": "8aeffc32-4175-4c1d-8b7e-cd00dde3b95f"
       },
       "buildKey": "604aef0aef5ac2bc8c0779decc6b3050",
-      "cdnKeyFile": {"name": "blue/cdnkeys/78a4a93564c33e6b5df23694e2bd781b"},
-      "definition": "c14bc1d1a3954a8ca399db35323e76ea",
+      "cdnKeyFile": {"name": "green/cdnkeys/78a4a93564c33e6b5df23694e2bd781b"},
+      "definition": "fbfaa36cdcbf6fa4643aef0994452d7a",
       "keyRing": "",
-      "lastModified": "2026-12-04T21:07:42.000Z",
+      "lastModified": "2026-12-04T23:01:36.000Z",
       "path": "tpr/aukse",
       "productConfig": {"cdnPath": "", "hash": "ce3298f769a7a62fb1be5e3eda8e4dc2"},
       "regions": [{"branches": ["us"], "cdns": "5df28292ef067b2a6a96a7f4528ead5c"}],

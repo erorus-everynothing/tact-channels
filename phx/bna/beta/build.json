@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "18075_release_2.54.0-beta", "token": "1dbab2ee-7d57-4562-9844-1196735ab564"},
   "buildKey": "2ecc39964d60f515e46144ddf6de29c2",
-  "cdnKeyFile": {"name": "blue/cdnkeys/e2e61f3d31d4822b4253c472a57c5569"},
-  "definition": "06df148cabe96e02b3658190ad9f742f",
+  "cdnKeyFile": {"name": "green/cdnkeys/e2e61f3d31d4822b4253c472a57c5569"},
+  "definition": "0062454cccce9b2ef05eb9bef81f0b35",
   "keyRing": "",
-  "lastModified": "2026-12-02T23:08:49.000Z",
+  "lastModified": "2026-12-04T23:02:14.000Z",
   "path": "tpr/bnt002",
   "productConfig": {"cdnPath": "", "hash": "c9dc6de3a629d80327fc6e96256dd19e"},
   "regions": [

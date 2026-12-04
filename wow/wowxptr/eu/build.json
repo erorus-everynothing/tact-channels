@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "WOW-71269patch12.2.0_XPTR", "token": "6894b0c4-4b25-4fa6-bfd4-e68578641dd0"},
   "buildKey": "de06e192afb60a4fc8467bfa8937b1ac",
-  "cdnKeyFile": {"name": "blue/cdnkeys/60d157c4af3327a4a5a81b6919eb523e"},
-  "definition": "e626d1faa956d8ad602003f928fcce30",
+  "cdnKeyFile": {"name": "green/cdnkeys/60d157c4af3327a4a5a81b6919eb523e"},
+  "definition": "03aecbdcf5931c964962198848267731",
   "keyRing": "",
-  "lastModified": "2026-12-03T18:05:31.000Z",
+  "lastModified": "2026-12-04T23:08:39.000Z",
   "path": "tpr/wow",
   "productConfig": {"cdnPath": "", "hash": "c5983bded94d708c1958dde1fa6dbf22"},
   "regions": [

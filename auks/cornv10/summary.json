@@ -3,20 +3,20 @@
     {
       "armadilloKey": "",
       "branches": ["eu"],
-      "build": {"name": "trunk_30178600_zul_full_bnet_v10_dev", "token": "37498bb9-2844-4967-b94a-c34a6d7b4114"},
-      "buildKey": "8afb80c666429adbed7730a956721633",
+      "build": {"name": "trunk_30322712_zul_full_bnet_v10_dev", "token": "85673c91-6ebb-4f4f-8331-73407e3e1a5d"},
+      "buildKey": "3c537632620a8911641f05fe33d4ea5b",
       "cdnKeyFile": {"name": "blue/cdnkeys/972470f7d64690df041fd24457b9fff7"},
-      "definition": "5b739a04c218b3ff1103662a989feeec",
+      "definition": "c4c65b0ef60eab4053af06969f69e927",
       "keyRing": "",
-      "lastModified": "2026-11-25T16:27:00.000Z",
+      "lastModified": "2026-12-04T15:06:10.000Z",
       "path": "tpr/cornv",
       "productConfig": {"cdnPath": "", "hash": "d401bc29fd2ffaa25df7c24da92b75ce"},
       "regions": [
         {"branches": ["eu"], "cdns": "084aea14e8342085ace15de6e8a53b72"},
         {"branches": ["us"], "cdns": "ad298166bc8896ec90ad1cff7b693bd5"}
       ],
-      "versionNumber": 30178600,
-      "versionString": "0.0.0.30178600d"
+      "versionNumber": 30322712,
+      "versionString": "0.0.0.30322712d"
     },
     {
       "armadilloKey": "",

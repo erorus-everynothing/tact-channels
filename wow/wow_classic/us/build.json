@@ -1,11 +1,11 @@
 {
   "armadilloKey": "",
-  "build": {"name": "WOW-71089patch5.5.4_ClassicRetail", "token": "b36a45ce-88ae-4022-a3f1-4bed107d9f61"},
-  "buildKey": "1565bb08be2b1a8c181f7d471b3653fb",
+  "build": {"name": "WOW-71317patch5.5.4_ClassicRetail", "token": "c59f02db-6a38-4c58-8970-f3adc8b900e2"},
+  "buildKey": "47418fd41c2effcc01b3bfca585571c4",
   "cdnKeyFile": {"name": "green/cdnkeys/9a62c5efbaf5da27f5df7410b154e8c6"},
-  "definition": "681f4cd4fdcd24cd02d71ea262029409",
+  "definition": "3e8b7d38c86368bcd327a3b91d92cb8a",
   "keyRing": "",
-  "lastModified": "2026-12-04T23:08:19.000Z",
+  "lastModified": "2026-12-05T01:52:40.000Z",
   "path": "tpr/wow",
   "productConfig": {"cdnPath": "", "hash": "f337a1b6ece3dacf3ec807287f3c2aa6"},
   "regions": [
@@ -14,6 +14,6 @@
     {"branches": ["cn"], "cdns": "3cc07b8abb8ad2f7349e2613d7fdad94"},
     {"branches": ["kr"], "cdns": "8967c799fa1e344e1b8dfe8d95e517fe"}
   ],
-  "versionNumber": 71089,
-  "versionString": "5.5.4.71089"
+  "versionNumber": 71317,
+  "versionString": "5.5.4.71317"
 }

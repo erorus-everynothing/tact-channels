@@ -1,11 +1,11 @@
 {
   "armadilloKey": "",
-  "build": {"name": "WOW-70522patch3.80.2_ClassicTitan", "token": "eb2b8fa5-3e63-419f-84de-ca85f3db4c42"},
-  "buildKey": "eed3978f9e962450c5a358ef0dcbcf64",
+  "build": {"name": "WOW-71312patch3.80.2_ClassicTitan", "token": "b3ab9bd1-8e13-4885-ba0d-75239addf46e"},
+  "buildKey": "2c426ea46e2da903830027acfbf91cdd",
   "cdnKeyFile": {"name": "green/cdnkeys/aa540d6d77fa9bc61f07a62f5911e245"},
-  "definition": "3b69f31815611c90481ab6d708910044",
+  "definition": "c7588ee9bd7eeb98153c8afe1b80b092",
   "keyRing": "",
-  "lastModified": "2026-12-04T23:08:23.000Z",
+  "lastModified": "2026-12-05T01:17:51.000Z",
   "path": "tpr/wow",
   "productConfig": {"cdnPath": "", "hash": "11a7ea270082c4636d7c2edbcda7ae94"},
   "regions": [
@@ -14,6 +14,6 @@
     {"branches": ["cn"], "cdns": "3cc07b8abb8ad2f7349e2613d7fdad94"},
     {"branches": ["kr"], "cdns": "8967c799fa1e344e1b8dfe8d95e517fe"}
   ],
-  "versionNumber": 70522,
-  "versionString": "3.80.2.70522"
+  "versionNumber": 71312,
+  "versionString": "3.80.2.71312"
 }

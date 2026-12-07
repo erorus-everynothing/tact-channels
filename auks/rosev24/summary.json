@@ -24,20 +24,20 @@
     {
       "armadilloKey": "",
       "branches": ["kr"],
-      "build": {"name": "release_30321982_cod26_season2_bnet_v24_dev", "token": "65c6859e-167a-4dd0-9901-8ea06388e2f4"},
-      "buildKey": "f6f782314d4850455915a0ddb4ed6dd8",
+      "build": {"name": "release_30356801_cod26_season2_bnet_v6_dev", "token": "a9218194-cb3a-42d8-ba39-afced6ae63da"},
+      "buildKey": "a77aebabcfba047c773ef91138db54e4",
       "cdnKeyFile": {"name": "green/cdnkeys/06341ad14df438f56a39ef03784e83ec"},
-      "definition": "b733dcaedc41a53e6bc8218c43f8b116",
+      "definition": "e631f44cc2918d825be4fe3b88f10d3f",
       "keyRing": "",
-      "lastModified": "2026-12-04T23:06:51.000Z",
+      "lastModified": "2026-12-07T21:46:30.000Z",
       "path": "tpr/rosevb",
       "productConfig": {"cdnPath": "", "hash": "6ae831a4498558b167453cb3e44b2939"},
       "regions": [
         {"branches": ["us"], "cdns": "ad298166bc8896ec90ad1cff7b693bd5"},
         {"branches": ["eu"], "cdns": "084aea14e8342085ace15de6e8a53b72"}
       ],
-      "versionNumber": 30321982,
-      "versionString": "0.0.0.30321982d"
+      "versionNumber": 30356801,
+      "versionString": "0.0.0.30356801d"
     },
     {
       "armadilloKey": "",

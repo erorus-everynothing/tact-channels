@@ -1,18 +1,18 @@
 {
   "armadilloKey": "",
-  "build": {"name": "20261201-104351-witty-deer", "token": "ca9fe6c1-0785-46e8-b6dc-0d6fbd8c2a8f"},
-  "buildKey": "8b780065834b22307210ba54260af417",
+  "build": {"name": "20261207-092809-cruel-gorilla", "token": "9f753c0e-3b01-40cb-87e5-3f313741db35"},
+  "buildKey": "99d071bc0c1f842554a19d81cbe3dfcb",
   "cdnKeyFile": {"name": "green/cdnkeys/4adf6e4e2fce0f7bc205acd77117c97d"},
-  "definition": "d4248d55838f70e8d87819b4b2d80bfe",
-  "keyRing": "4c1b24ca1118b72b02ac237f2ddc85da",
-  "keyRingFile": {"name": "green/keyrings/4c1b24ca1118b72b02ac237f2ddc85da", "algorithm": "Armadillo"},
-  "lastModified": "2026-12-04T23:01:25.000Z",
+  "definition": "e5c851631213b7bc16cf13b3e50372b3",
+  "keyRing": "18eccaf87bd51d9ffdd1ac9b075fc87f",
+  "keyRingFile": {"name": "green/keyrings/18eccaf87bd51d9ffdd1ac9b075fc87f", "algorithm": "Armadillo"},
+  "lastModified": "2026-12-07T16:09:03.000Z",
   "path": "tpr/arisdev",
   "productConfig": {"cdnPath": "", "hash": "3bdd137c047e8e0a57b09a37c0b0203b"},
   "regions": [
     {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"},
     {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"}
   ],
-  "versionNumber": 549,
-  "versionString": "ADA388CAE4E0EADA1AA7CC09CC06769F"
+  "versionNumber": 550,
+  "versionString": "0EEF148DA9FA0890ECACFA7DA8880896"
 }

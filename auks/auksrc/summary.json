@@ -4,14 +4,14 @@
       "armadilloKey": "",
       "branches": ["us"],
       "build": {
-        "name": "release_30137993_cod26_season1_5_signed_bnet_rc1_ship",
-        "token": "a268feb3-ebee-4190-8732-2e3b55047ba4"
+        "name": "release_30137993_cod26_season1_5_signed_bnet_rc1_SA_ship",
+        "token": "5216c9ff-3a69-4afd-adcf-070bcf040851"
       },
-      "buildKey": "5a1c0338a9936924336ac18067e8b38a",
+      "buildKey": "49dd2000535d88169b3183b476d1a52e",
       "cdnKeyFile": {"name": "green/cdnkeys/a2edaf1e1339ff7aeb14dc1a103c5d0b"},
-      "definition": "8f64f60653fceb2f26fafd74cfed536e",
+      "definition": "2b4e1c1832deb6c48a312bc10b9c10c6",
       "keyRing": "",
-      "lastModified": "2026-12-04T23:01:38.000Z",
+      "lastModified": "2026-12-07T20:31:10.000Z",
       "path": "tpr/aukslrc",
       "productConfig": {"cdnPath": "", "hash": "a0c20d42ed9932710660cff55b94c3d3"},
       "regions": [

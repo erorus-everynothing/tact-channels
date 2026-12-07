@@ -1,17 +1,17 @@
 {
   "armadilloKey": "",
-  "build": {"name": "trunk_30323357_kra_clean_bnet_v1_dev", "token": "6044fac2-9ad2-40fd-8daa-35b67cdff3e8"},
-  "buildKey": "62e20c60aceb16ecc1462711ce17f619",
+  "build": {"name": "trunk_30357771_kra_clean_bnet_v1_dev", "token": "01164b17-5b40-47e6-a2ab-8929c8fed16d"},
+  "buildKey": "31dbbc95b447ea84bd00511e6dc4c21b",
   "cdnKeyFile": {"name": "green/cdnkeys/cda8cce0302edf43d8e8e60cf67986a9"},
-  "definition": "748d046a312a701b80f9bc254ca7cb36",
+  "definition": "f7938b36541c619a97462480d0793ba2",
   "keyRing": "",
-  "lastModified": "2026-12-04T23:04:07.000Z",
+  "lastModified": "2026-12-07T15:22:41.000Z",
   "path": "tpr/kelpv",
   "productConfig": {"cdnPath": "", "hash": "b175c78cba9294cbe1dd572dbc43d684"},
   "regions": [
     {"branches": ["us"], "cdns": "ad298166bc8896ec90ad1cff7b693bd5"},
     {"branches": ["eu"], "cdns": "084aea14e8342085ace15de6e8a53b72"}
   ],
-  "versionNumber": 30323357,
-  "versionString": "1.0.3.30323357d"
+  "versionNumber": 30357771,
+  "versionString": "1.0.3.30357771d"
 }

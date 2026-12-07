@@ -1,17 +1,17 @@
 {
   "armadilloKey": "",
-  "build": {"name": "prometheus-2_99_0_0-156136-GM-prodev1", "token": "f87c5ade-58b0-4258-83b2-a2255fa48783"},
-  "buildKey": "9de38bda2d0cf08844fd0a8d57d02346",
+  "build": {"name": "prometheus-2_99_0_0-156168-GM-prodev1", "token": "3efd54b1-058f-42bd-a658-7f68e5d6eaad"},
+  "buildKey": "f507a1a8859ac60fe7dd9e76876365ab",
   "cdnKeyFile": {"name": "green/cdnkeys/952ee79caebb7a877df88d22f6ee5415"},
-  "definition": "c3a30582e2e79b3a71d7e0aa5ae3abfb",
+  "definition": "8f67f3caf4472ca83c6a7cd871acab1b",
   "keyRing": "",
-  "lastModified": "2026-12-04T23:05:40.000Z",
+  "lastModified": "2026-12-07T14:52:40.000Z",
   "path": "tpr/proa",
   "productConfig": {"cdnPath": "", "hash": "5a7367555c811b090f0864931e589fd7"},
   "regions": [
     {"branches": ["us"], "cdns": "8ba8fd31ff5c56864770fe5fe5f42d01"},
     {"branches": ["eu"], "cdns": "7c8b57c7a1d9c82ee9dc10381fca9acb"}
   ],
-  "versionNumber": 156136,
-  "versionString": "2.99.0.0.156136"
+  "versionNumber": 156168,
+  "versionString": "2.99.0.0.156168"
 }

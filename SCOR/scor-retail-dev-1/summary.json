@@ -3,12 +3,12 @@
     {
       "armadilloKey": "",
       "branches": ["eu", "kr", "us"],
-      "build": {"name": "SeaOfThieves_2.153.6901.0", "token": "261460b5-4962-4d4a-85e2-31c61d91f8eb"},
-      "buildKey": "f1ece7a3ce8e538223378821fa913176",
+      "build": {"name": "SeaOfThieves_2.154.3573.0", "token": "5830efdc-7638-4922-bb24-04869a54f4e7"},
+      "buildKey": "8f7b99dd4b4b4152ade55318402cf8f6",
       "cdnKeyFile": {"name": "green/cdnkeys/ef82315ec0fccd49276eda90a51aaf32"},
-      "definition": "a7eada9680bc97416dbdfcc8d20ed8a0",
+      "definition": "cc347ada872b3cfbeeb8f26c8734d0c1",
       "keyRing": "",
-      "lastModified": "2026-12-04T23:07:54.000Z",
+      "lastModified": "2026-12-07T17:16:21.000Z",
       "path": "tpr/scordev",
       "productConfig": {"cdnPath": "", "hash": "303005c4a30e508161f1f7d26fc72b96"},
       "regions": [
@@ -16,8 +16,8 @@
         {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"},
         {"branches": ["kr"], "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"}
       ],
-      "versionNumber": 1536901,
-      "versionString": "2.153.6901.0"
+      "versionNumber": 1543573,
+      "versionString": "2.154.3573.0"
     }
   ],
   "infrastructure": false,

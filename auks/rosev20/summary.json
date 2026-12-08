@@ -3,20 +3,20 @@
     {
       "armadilloKey": "",
       "branches": ["eu"],
-      "build": {"name": "release_30296520_cod26_season2_bnet_v20_dev", "token": "66b23c34-8c94-46d5-80b8-de0b73b1cd6b"},
-      "buildKey": "1e667e1498fd6151674ca758d1b31db5",
+      "build": {"name": "release_30341711_cod26_season2_bnet_v20_dev", "token": "84516881-4cc6-442a-b7dd-a54d79e25104"},
+      "buildKey": "799aeadc0f4520d93ff918031539db0b",
       "cdnKeyFile": {"name": "green/cdnkeys/10ca03d680e43fe6513297eec93aa72c"},
-      "definition": "b3cc7d809166276d487d2950be9c9951",
+      "definition": "b739c7b4e25452c8c6fd42e06dfa94fd",
       "keyRing": "",
-      "lastModified": "2026-12-04T23:06:45.000Z",
+      "lastModified": "2026-12-07T18:25:50.000Z",
       "path": "tpr/rosev",
       "productConfig": {"cdnPath": "", "hash": "70baf70f15ea806d6812d41e9855d006"},
       "regions": [
         {"branches": ["us"], "cdns": "ad298166bc8896ec90ad1cff7b693bd5"},
         {"branches": ["eu"], "cdns": "084aea14e8342085ace15de6e8a53b72"}
       ],
-      "versionNumber": 30296520,
-      "versionString": "0.0.0.30296520d"
+      "versionNumber": 30341711,
+      "versionString": "0.0.0.30341711d"
     },
     {
       "armadilloKey": "",
@@ -42,20 +42,20 @@
     {
       "armadilloKey": "",
       "branches": ["us"],
-      "build": {"name": "release_30341711_cod26_season2_bnet_v20_dev", "token": "84516881-4cc6-442a-b7dd-a54d79e25104"},
-      "buildKey": "799aeadc0f4520d93ff918031539db0b",
+      "build": {"name": "release_30377407_cod26_season2_bnet_v20_dev", "token": "1279662e-4453-453a-b16f-67f483f2534b"},
+      "buildKey": "7e0dfe7558859508af4de5ec9eb3798c",
       "cdnKeyFile": {"name": "green/cdnkeys/10ca03d680e43fe6513297eec93aa72c"},
-      "definition": "b739c7b4e25452c8c6fd42e06dfa94fd",
+      "definition": "32051c6fe82fd69bb716e083013b8286",
       "keyRing": "",
-      "lastModified": "2026-12-07T18:25:50.000Z",
+      "lastModified": "2026-12-08T18:32:32.000Z",
       "path": "tpr/rosev",
       "productConfig": {"cdnPath": "", "hash": "70baf70f15ea806d6812d41e9855d006"},
       "regions": [
         {"branches": ["us"], "cdns": "ad298166bc8896ec90ad1cff7b693bd5"},
         {"branches": ["eu"], "cdns": "084aea14e8342085ace15de6e8a53b72"}
       ],
-      "versionNumber": 30341711,
-      "versionString": "0.0.0.30341711d"
+      "versionNumber": 30377407,
+      "versionString": "0.0.0.30377407d"
     }
   ],
   "infrastructure": false,

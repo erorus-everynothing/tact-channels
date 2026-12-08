@@ -1,11 +1,11 @@
 {
   "armadilloKey": "",
-  "build": {"name": "SeaOfThieves_2.154.3573.0", "token": "5830efdc-7638-4922-bb24-04869a54f4e7"},
-  "buildKey": "8f7b99dd4b4b4152ade55318402cf8f6",
+  "build": {"name": "SeaOfThieves_2.154.3573.0", "token": "2e03fd45-6159-4262-93eb-5c52cb242edd"},
+  "buildKey": "404de50c5bc1fe3c7dd5a50f9cc9030c",
   "cdnKeyFile": {"name": "green/cdnkeys/ef82315ec0fccd49276eda90a51aaf32"},
-  "definition": "cc347ada872b3cfbeeb8f26c8734d0c1",
+  "definition": "eb82227d7478b7b3881aa9030a5d1c9a",
   "keyRing": "",
-  "lastModified": "2026-12-07T17:16:21.000Z",
+  "lastModified": "2026-12-08T10:53:50.000Z",
   "path": "tpr/scordev",
   "productConfig": {"cdnPath": "", "hash": "303005c4a30e508161f1f7d26fc72b96"},
   "regions": [

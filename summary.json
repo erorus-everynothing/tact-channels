@@ -1,10 +1,10 @@
 {
   "path": "green/",
   "public": {
-    "channel": "6bec5a34d0f7d395559ad9efde2b23ef"
+    "channel": "26c23e5c12540982a7fdd7f065050324"
   },
-  "lastModified": "2026-12-09T18:42:33.000Z",
-  "pointerLastModified": "2026-12-09T18:42:34.000Z",
+  "lastModified": "2026-12-09T18:56:15.000Z",
+  "pointerLastModified": "2026-12-09T18:56:17.000Z",
   "products": {
     "agent": [
       "agent",
@@ -616,6 +616,7 @@
       "wownev11",
       "wownev12",
       "wowt",
+      "wowv",
       "wowxptr",
       "wowz"
     ],

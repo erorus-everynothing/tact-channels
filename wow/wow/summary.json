@@ -2,7 +2,7 @@
   "builds": [
     {
       "armadilloKey": "",
-      "branches": ["cn", "kr", "sg", "tw", "us", "xx"],
+      "branches": ["cn", "kr", "sg", "tw", "xx"],
       "build": {"name": "WOW-71319patch12.1.7_Retail", "token": "7c58b726-ba33-42d2-9762-a21db8b145bb"},
       "buildKey": "b4ffa2b837987b0fd448e0fcf2c1174b",
       "cdnKeyFile": {"name": "green/cdnkeys/b5aec93c89cb329ef45c9b6953637103"},
@@ -23,7 +23,7 @@
     },
     {
       "armadilloKey": "",
-      "branches": ["eu"],
+      "branches": ["eu", "us"],
       "build": {"name": "WOW-71368patch12.1.7_Retail", "token": "6fe2e309-d675-4bef-9513-7e0467002545"},
       "buildKey": "ce1210ce49bffe1ea33bac5b5929c51d",
       "cdnKeyFile": {"name": "green/cdnkeys/b5aec93c89cb329ef45c9b6953637103"},

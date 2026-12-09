@@ -1,11 +1,11 @@
 {
   "armadilloKey": "",
-  "build": {"name": "1.0.2.2818-retail", "token": "1a302a4a-00c9-4211-814f-7c165c4e248d"},
-  "buildKey": "8c048a36ce9cea83936080ab97816f03",
+  "build": {"name": "1.0.2.3110-retail", "token": "3997340a-e410-463f-a64b-84b70ba35cca"},
+  "buildKey": "7719372376e1f69122deedb1a7648883",
   "cdnKeyFile": {"name": "green/cdnkeys/5231e146a60513bcbf95aacac85d3d73"},
-  "definition": "ca781c665550446e4940f9b86b07d6b8",
+  "definition": "c33c3067b40d79f2a9ac2accefc55583",
   "keyRing": "",
-  "lastModified": "2026-12-04T23:08:08.000Z",
+  "lastModified": "2026-12-09T21:57:22.000Z",
   "path": "tpr/w2r-live",
   "productConfig": {"cdnPath": "", "hash": "92c79e0f6ab9b69c7d3b6d512006ae1c"},
   "regions": [
@@ -13,6 +13,6 @@
     {"branches": ["us", "tw"], "cdns": "919646d723f2fff72418101b1223ddb0"},
     {"branches": ["kr"], "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"}
   ],
-  "versionNumber": 2818,
-  "versionString": "1.0.2.2818"
+  "versionNumber": 3110,
+  "versionString": "1.0.2.3110"
 }

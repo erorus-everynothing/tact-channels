@@ -6,14 +6,14 @@
   },
   "buildKey": "44ea19fbcaf0c9eaa564c269b34328af",
   "cdnKeyFile": {"name": "green/cdnkeys/0f68cfd6d14f0b4231d99d781dba4770"},
-  "definition": "26696940bfa7eebcb579c563edec6d05",
+  "definition": "1ac767f90744d4d70a8bfaaf5bc18672",
   "keyRing": "",
-  "lastModified": "2026-12-04T23:06:27.000Z",
+  "lastModified": "2026-12-10T16:40:15.000Z",
   "path": "tpr/sagevb",
   "productConfig": {"cdnPath": "", "hash": ""},
   "regions": [
-    {"branches": ["us"], "cdns": "757e7b7e95a90045be37e99daf9f9421"},
-    {"branches": ["eu"], "cdns": "40a3feb55a2626f3b3145db3111a2523"}
+    {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"},
+    {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"}
   ],
   "versionNumber": 21476240,
   "versionString": "0.0.1.21476240s"

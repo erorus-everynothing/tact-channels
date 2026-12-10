@@ -6,14 +6,14 @@
       "build": {"name": "cert_24495928_cod25_tu1_bnet_v26_dev", "token": "22dba4f3-9bc1-4b11-b060-d925616bd48e"},
       "buildKey": "7a8f854053a227d7af9f7da61a58ac7c",
       "cdnKeyFile": {"name": "green/cdnkeys/281112990b14c99f56de85a7d8a65689"},
-      "definition": "4bea4fb271ead3c0025a10eddcd4bc54",
+      "definition": "8adbe2c8eb095555c8af0e7fefdb2bd3",
       "keyRing": "",
-      "lastModified": "2026-12-04T23:07:39.000Z",
+      "lastModified": "2026-12-10T16:40:21.000Z",
       "path": "tpr/sagevb",
       "productConfig": {"cdnPath": "", "hash": "9a8bd8baf0f11239de971a3476eb4565"},
       "regions": [
-        {"branches": ["us"], "cdns": "757e7b7e95a90045be37e99daf9f9421"},
-        {"branches": ["eu"], "cdns": "40a3feb55a2626f3b3145db3111a2523"}
+        {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"},
+        {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"}
       ],
       "versionNumber": 24495928,
       "versionString": "0.0.1.24495928d"
@@ -24,14 +24,14 @@
       "build": {"name": "release_24359020_cod25_tu1_bnet_v26_dev", "token": "048dbb53-cdce-4c1a-a744-74478cfac2f7"},
       "buildKey": "5d35e95cc0a5858b59372759c79ddc34",
       "cdnKeyFile": {"name": "green/cdnkeys/281112990b14c99f56de85a7d8a65689"},
-      "definition": "98f82dc49a9460187d48be7e09f5cc30",
+      "definition": "5df33755a7d8f6652a08dc93a936c41d",
       "keyRing": "",
-      "lastModified": "2026-12-04T23:07:39.000Z",
+      "lastModified": "2026-12-10T16:40:21.000Z",
       "path": "tpr/sagevb",
       "productConfig": {"cdnPath": "", "hash": "00119268a7fd468e8f6e9e949476460e"},
       "regions": [
-        {"branches": ["us"], "cdns": "757e7b7e95a90045be37e99daf9f9421"},
-        {"branches": ["eu"], "cdns": "40a3feb55a2626f3b3145db3111a2523"}
+        {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"},
+        {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"}
       ],
       "versionNumber": 24359020,
       "versionString": "0.0.1.24359020d"

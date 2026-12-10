@@ -1,11 +1,11 @@
 {
   "armadilloKey": "",
-  "build": {"name": "prometheus-2_26_1_0-156241-providcn3", "token": "7bbf6139-087b-4607-b721-8469c955ee38"},
-  "buildKey": "fcc7c50d04e4a1da01b7391c29c31b89",
+  "build": {"name": "prometheus-2_26_1_0-156292-providcn3", "token": "34c0521c-69f2-440b-bfa4-12fb683028ac"},
+  "buildKey": "f038dc0936f45339f18f3d5a760f9212",
   "cdnKeyFile": {"name": "green/cdnkeys/04a870839341bf5a07adf9528e0776d8"},
-  "definition": "c6691f5718250bf4ea6bb2a9a3fbcc74",
+  "definition": "bdd8816763c8124a9f8724113b7c4baa",
   "keyRing": "",
-  "lastModified": "2026-12-09T21:03:51.000Z",
+  "lastModified": "2026-12-10T21:05:21.000Z",
   "path": "tpr/prov3/2",
   "productConfig": {"cdnPath": "", "hash": "b3824d3b626a0f0d9c559b097a071819"},
   "regions": [
@@ -13,6 +13,6 @@
     {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"},
     {"branches": ["tw", "us"], "cdns": "919646d723f2fff72418101b1223ddb0"}
   ],
-  "versionNumber": 156241,
-  "versionString": "2.26.1.0.156241"
+  "versionNumber": 156292,
+  "versionString": "2.26.1.0.156292"
 }

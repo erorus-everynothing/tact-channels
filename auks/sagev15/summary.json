@@ -6,14 +6,14 @@
       "build": {"name": "main_27707382_sat_clean_future_bnet_v15_dev", "token": "0cbea558-616e-423a-803b-0f46962a4438"},
       "buildKey": "c9db92df92556328f1db759f9819b650",
       "cdnKeyFile": {"name": "green/cdnkeys/aacf7de439e8bb2648301edf6cb45b17"},
-      "definition": "aeb7c53b15daf529b87b929086d9204d",
+      "definition": "a40b34b187690d847a436b707df62215",
       "keyRing": "",
-      "lastModified": "2026-12-04T23:07:20.000Z",
+      "lastModified": "2026-12-10T16:41:32.000Z",
       "path": "tpr/sagev",
       "productConfig": {"cdnPath": "", "hash": "b49958cd06c2c3cdca446db2e206e32f"},
       "regions": [
-        {"branches": ["eu"], "cdns": "c9be44881e46a1d0ef01aef1604e192b"},
-        {"branches": ["us"], "cdns": "d8a796bebbc426f10aebec716253825a"}
+        {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"},
+        {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"}
       ],
       "versionNumber": 27707382,
       "versionString": "0.0.0.27707382d"
@@ -24,14 +24,14 @@
       "build": {"name": "main_27671710_sat_clean_future_bnet_v15_dev", "token": "593a0c3d-fb89-4951-9b99-0cd5b50c8fec"},
       "buildKey": "f31bf6339027de6c2bba0db17b2fbcb9",
       "cdnKeyFile": {"name": "green/cdnkeys/aacf7de439e8bb2648301edf6cb45b17"},
-      "definition": "8c0293aa62c73ca26c9553cfff94a700",
+      "definition": "aab6309c5f6e5d292210bfae2738b142",
       "keyRing": "",
-      "lastModified": "2026-12-04T23:07:20.000Z",
+      "lastModified": "2026-12-10T16:41:32.000Z",
       "path": "tpr/sagev",
       "productConfig": {"cdnPath": "", "hash": "b49958cd06c2c3cdca446db2e206e32f"},
       "regions": [
-        {"branches": ["eu"], "cdns": "c9be44881e46a1d0ef01aef1604e192b"},
-        {"branches": ["us"], "cdns": "d8a796bebbc426f10aebec716253825a"}
+        {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"},
+        {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"}
       ],
       "versionNumber": 27671710,
       "versionString": "0.0.0.27671710d"
@@ -45,14 +45,14 @@
       },
       "buildKey": "ee4e374dc4aad1a9394c3702ee3241fa",
       "cdnKeyFile": {"name": "green/cdnkeys/aacf7de439e8bb2648301edf6cb45b17"},
-      "definition": "1bda66ef99f69fb14458d419899e8149",
+      "definition": "b3a6102778b555721cd64d9d9c8d38cf",
       "keyRing": "",
-      "lastModified": "2026-12-04T23:07:21.000Z",
+      "lastModified": "2026-12-10T16:41:32.000Z",
       "path": "tpr/sagev",
       "productConfig": {"cdnPath": "", "hash": "230b3c17de755d672c28e3e0bde5cfff"},
       "regions": [
-        {"branches": ["eu"], "cdns": "c9be44881e46a1d0ef01aef1604e192b"},
-        {"branches": ["us"], "cdns": "d8a796bebbc426f10aebec716253825a"}
+        {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"},
+        {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"}
       ],
       "versionNumber": 27151487,
       "versionString": "0.0.0.27151487d"

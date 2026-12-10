@@ -3,14 +3,14 @@
   "build": {"name": "release_30373467_cod25_sep_tu18_bnet_v1_dev", "token": "d81f3f09-eb52-4d73-bd19-0f3f8b000fba"},
   "buildKey": "0edd263f916d1d0f47ff8bc614cb70bf",
   "cdnKeyFile": {"name": "green/cdnkeys/a900e87b573ec805814195fe918300e9"},
-  "definition": "a03c3982ccffa781a25d2b685b0747c8",
+  "definition": "baa9b346833fc4fe911855ded9510d50",
   "keyRing": "",
-  "lastModified": "2026-12-09T15:13:22.000Z",
+  "lastModified": "2026-12-10T16:41:26.000Z",
   "path": "tpr/sagev",
   "productConfig": {"cdnPath": "", "hash": "9498f08a64c5605a50c2723573aed7b5"},
   "regions": [
-    {"branches": ["eu"], "cdns": "c9be44881e46a1d0ef01aef1604e192b"},
-    {"branches": ["us"], "cdns": "d8a796bebbc426f10aebec716253825a"}
+    {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"},
+    {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"}
   ],
   "versionNumber": 30373467,
   "versionString": "0.0.0.30373467d"

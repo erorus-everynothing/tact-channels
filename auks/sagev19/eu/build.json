@@ -3,14 +3,14 @@
   "build": {"name": "trunk_26766704_sat_ihv_bnet_v19_vendor", "token": "ab56e3c6-6d1f-44d4-a40e-9512ec0160ec"},
   "buildKey": "ded2201deb661a55133b43e9ea29c99b",
   "cdnKeyFile": {"name": "green/cdnkeys/a9460b9fcb56d3983e81713f7f86084d"},
-  "definition": "832e3214f9e0a0d2cbdf772b5283e247",
+  "definition": "b8a883708a960ea7de062406ec187065",
   "keyRing": "",
-  "lastModified": "2026-12-04T23:07:26.000Z",
+  "lastModified": "2026-12-10T16:41:35.000Z",
   "path": "tpr/sagev",
   "productConfig": {"cdnPath": "", "hash": "2a6be0c3e19bfefb646133016cea8cd6"},
   "regions": [
-    {"branches": ["eu"], "cdns": "c9be44881e46a1d0ef01aef1604e192b"},
-    {"branches": ["us"], "cdns": "d8a796bebbc426f10aebec716253825a"}
+    {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"},
+    {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"}
   ],
   "versionNumber": 26766704,
   "versionString": "0.0.1.26766704d"

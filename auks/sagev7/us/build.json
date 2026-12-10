@@ -3,14 +3,14 @@
   "build": {"name": "main_29233365_sat_clean_future_bnet_v7_dev", "token": "6402927d-b032-406e-9160-7e3ec198a0a6"},
   "buildKey": "2d2eb93555c905d8f70f9f22bc856e78",
   "cdnKeyFile": {"name": "green/cdnkeys/3b5c4f6586ba6d58f8d518a9e8bc0463"},
-  "definition": "36bc475436fe1de2838e75a831c69096",
+  "definition": "9add06b2b66da1dbb39576883ecc9ada",
   "keyRing": "",
-  "lastModified": "2026-12-04T23:07:49.000Z",
+  "lastModified": "2026-12-10T16:41:41.000Z",
   "path": "tpr/sagev",
   "productConfig": {"cdnPath": "", "hash": "7a9e34b568e04dce3167f795752a7adb"},
   "regions": [
-    {"branches": ["eu"], "cdns": "c9be44881e46a1d0ef01aef1604e192b"},
-    {"branches": ["us"], "cdns": "d8a796bebbc426f10aebec716253825a"}
+    {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"},
+    {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"}
   ],
   "versionNumber": 29233365,
   "versionString": "0.0.0.29233365d"

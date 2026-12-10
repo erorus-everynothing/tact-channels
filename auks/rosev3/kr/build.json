@@ -1,12 +1,12 @@
 {
   "armadilloKey": "",
   "build": {
-    "name": "trunk_30251563_cod26_daily_cod26_daily_bnet_v3_dev",
-    "token": "db33370f-cacb-4659-9ab7-ae1d4ca49982"
+    "name": "trunk_30275946_cod26_daily_cod26_daily_bnet_v3_dev",
+    "token": "cd912e03-6c16-4b8c-ab94-cafe8b65d3f7"
   },
-  "buildKey": "4182b07b281aed689dde5f5afb409d7a",
+  "buildKey": "ee6171e4ca350eff1682621ffd6b3e7f",
   "cdnKeyFile": {"name": "green/cdnkeys/cb602f27b4951a9f7472002eccf9ae46"},
-  "definition": "3bbbf5c67fcc9b2f52aec2ea64668e54",
+  "definition": "fedfca9f415eaac3d76322d60e713682",
   "keyRing": "",
   "lastModified": "2026-12-04T23:06:54.000Z",
   "path": "tpr/rosev",
@@ -15,6 +15,6 @@
     {"branches": ["us"], "cdns": "ad298166bc8896ec90ad1cff7b693bd5"},
     {"branches": ["eu"], "cdns": "084aea14e8342085ace15de6e8a53b72"}
   ],
-  "versionNumber": 30251563,
-  "versionString": "0.0.0.30251563d"
+  "versionNumber": 30275946,
+  "versionString": "0.0.0.30275946d"
 }

@@ -4,22 +4,22 @@
       "armadilloKey": "",
       "branches": ["us"],
       "build": {
-        "name": "release_driver_27_08_2026_28696816_valkyrie_valkyrie_dev_dev2",
-        "token": "47211e34-88fb-4f8f-9efb-6adda1ce7d41"
+        "name": "release_cod26_season2_driver_10_12_2026_30403126_valkyrie_dev2",
+        "token": "9587c5f3-ea5b-4790-975f-355ea1743813"
       },
-      "buildKey": "85ccc1af87fb02e7d89b65c573116fac",
+      "buildKey": "ffa9964c9ea0083249ab7ff6a5a182e6",
       "cdnKeyFile": {"name": "green/cdnkeys/11c780586d134e42cb0587203245452a"},
-      "definition": "6fed066c43e47a5bd318bd44a66a4cc3",
+      "definition": "663b27eaa7fc7c0af73f5ea9a6e43a5f",
       "keyRing": "",
-      "lastModified": "2026-12-04T23:06:22.000Z",
+      "lastModified": "2026-12-10T16:11:01.000Z",
       "path": "tpr/rosevb",
       "productConfig": {"cdnPath": "", "hash": "c1cb537cd5d1257e2a86688ab0582ba4"},
       "regions": [
         {"branches": ["us"], "cdns": "ad298166bc8896ec90ad1cff7b693bd5"},
         {"branches": ["eu"], "cdns": "084aea14e8342085ace15de6e8a53b72"}
       ],
-      "versionNumber": 28696816,
-      "versionString": "0.0.1.28696816d"
+      "versionNumber": 30403126,
+      "versionString": "0.0.1.30403126d"
     }
   ],
   "infrastructure": false,

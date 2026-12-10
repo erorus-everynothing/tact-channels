@@ -6,12 +6,12 @@
   },
   "buildKey": "73273885684a7ea87c87b98939e6b0d1",
   "cdnKeyFile": {"name": "green/cdnkeys/cf786ecd0d124c5e5b161474e48e5fda"},
-  "definition": "20944956ff581351c24807816ad0d900",
+  "definition": "ef985acb6c0d634d6b7c2352c4694ea8",
   "keyRing": "",
-  "lastModified": "2026-12-04T23:01:34.000Z",
+  "lastModified": "2026-12-10T16:36:25.000Z",
   "path": "tpr/aukse",
   "productConfig": {"cdnPath": "", "hash": "cd894a3e4bdbbc5217225145778e372f"},
-  "regions": [{"branches": ["us"], "cdns": "5df28292ef067b2a6a96a7f4528ead5c"}],
+  "regions": [{"branches": ["us"], "cdns": "b6fb48f95d9ca4d2ac083a8eaaab74e5"}],
   "versionNumber": 28484796,
   "versionString": "2.16.2.28484794e"
 }

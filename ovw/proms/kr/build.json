@@ -3,15 +3,15 @@
   "build": {"name": "prometheus-1_41_0_4_W-63521-PROMS", "token": ""},
   "buildKey": "6b357f84f1b0d5e0cb664041cb8b0133",
   "cdnKeyFile": {"name": "green/cdnkeys/8d14c963279350f57780764b9f1252ed"},
-  "definition": "235faa0fac509c02d3fd9943d6f129d4",
+  "definition": "8fd1e32b63e481291391232121ea2113",
   "keyRing": "3dabb1bf65a3a797ccc6eff63c51b509",
   "keyRingFile": {"name": "green/keyrings/3dabb1bf65a3a797ccc6eff63c51b509"},
-  "lastModified": "2026-12-10T00:07:37.000Z",
+  "lastModified": "2026-12-10T06:33:30.000Z",
   "path": "tpr/ovw",
   "productConfig": {"cdnPath": "", "hash": "cb1f0464f84cb01df824f6a3163fc9f2"},
   "regions": [
     {"branches": ["eu", "us", "tw"], "cdns": "74b83fe99fce42c4633a350c64d4f289"},
-    {"branches": ["cn"], "cdns": "56983304b713028852eb7017918a3d07"},
+    {"branches": ["cn"], "cdns": "a8c298f28e96d5d12cc94fb166476e70"},
     {"branches": ["kr"], "cdns": "2a2ab2a4bddad3f25fe50f38bc3f2409"}
   ],
   "versionNumber": 63521,

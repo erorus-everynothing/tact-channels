@@ -3,15 +3,15 @@
   "build": {"name": "prometheus-1_46_1_0-67834-PROC-CN", "token": "b62d5c2d-c86e-463e-86dc-ef69838c7fbc"},
   "buildKey": "ed5fe6cd026efc5d30204487fd600c76",
   "cdnKeyFile": {"name": "green/cdnkeys/bcc0a438fa50c684886cde0b7ce55e3f"},
-  "definition": "3f82178f966146ef59cd0d74b292774d",
+  "definition": "f7abc43c2b8a8cb0925b387173f8230b",
   "keyRing": "3dabb1bf65a3a797ccc6eff63c51b509",
   "keyRingFile": {"name": "green/keyrings/3dabb1bf65a3a797ccc6eff63c51b509"},
-  "lastModified": "2026-12-10T00:07:36.000Z",
+  "lastModified": "2026-12-10T06:33:28.000Z",
   "path": "tpr/ovw",
   "productConfig": {"cdnPath": "", "hash": "239e25850fed8523606f835310277c16"},
   "regions": [
     {"branches": ["eu", "us", "tw"], "cdns": "74b83fe99fce42c4633a350c64d4f289"},
-    {"branches": ["cn"], "cdns": "56983304b713028852eb7017918a3d07"},
+    {"branches": ["cn"], "cdns": "a8c298f28e96d5d12cc94fb166476e70"},
     {"branches": ["kr"], "cdns": "2a2ab2a4bddad3f25fe50f38bc3f2409"}
   ],
   "versionNumber": 67834,

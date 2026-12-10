@@ -1,11 +1,11 @@
 {
   "armadilloKey": "",
-  "build": {"name": "258741_37.2.0", "token": "fe1c6bb2-336a-a537-005d-3f8d5899432c"},
-  "buildKey": "91d49648e70152d8003321ea74f306d8",
+  "build": {"name": "260263_37.2.2", "token": "704e8d67-429a-d33b-56ff-ef94e2a8ef3f"},
+  "buildKey": "607748b9adb3059a1c6457c5d89487f3",
   "cdnKeyFile": {"name": "green/cdnkeys/724ae97eb40db38a33fda7791a18ab0c"},
-  "definition": "22141e3cee8c73bc3b37f841a632b940",
+  "definition": "0277685206f39b6e8465c2fab25a7fb7",
   "keyRing": "",
-  "lastModified": "2026-12-04T23:04:03.000Z",
+  "lastModified": "2026-12-10T19:21:20.000Z",
   "path": "tpr/hs",
   "productConfig": {"cdnPath": "", "hash": "2956fba9063a9c84784f1ed7a566fbe0"},
   "regions": [
@@ -14,6 +14,6 @@
     {"branches": ["kr"], "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"},
     {"branches": ["cn"], "cdns": "3b1ed235e69dc0bab6b9d3a760e77297"}
   ],
-  "versionNumber": 258741,
-  "versionString": "37.2.0.258741"
+  "versionNumber": 260263,
+  "versionString": "37.2.2.260263.258741"
 }

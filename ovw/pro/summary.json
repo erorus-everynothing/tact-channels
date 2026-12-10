@@ -6,16 +6,17 @@
       "build": {"name": "prometheus-2_26_0_0-155905-CN-NEAC", "token": "028e06ad-89ea-4ffb-9386-d45a384cc126"},
       "buildKey": "6b6ef208128230d699d886d07bc1895b",
       "cdnKeyFile": {"name": "green/cdnkeys/b0b8abcddba4308a8cd47fcc40db3487"},
-      "definition": "379c82274e5972a4253ffd5753a9bc70",
+      "definition": "d422f4853a23adb92fa92851ae2a41d9",
       "keyRing": "3dabb1bf65a3a797ccc6eff63c51b509",
       "keyRingFile": {"name": "green/keyrings/3dabb1bf65a3a797ccc6eff63c51b509"},
-      "lastModified": "2026-12-10T06:33:25.000Z",
+      "lastModified": "2026-12-10T15:05:17.000Z",
       "path": "tpr/ovw",
       "productConfig": {"cdnPath": "", "hash": "14d469785b47c23da0592db533b757ec"},
       "regions": [
-        {"branches": ["eu", "us", "tw"], "cdns": "74b83fe99fce42c4633a350c64d4f289"},
-        {"branches": ["cn"], "cdns": "a8c298f28e96d5d12cc94fb166476e70"},
-        {"branches": ["kr"], "cdns": "2a2ab2a4bddad3f25fe50f38bc3f2409"}
+        {"branches": ["eu"], "cdns": "a1e995e7c002c9d2eaa79bf5757c675a"},
+        {"branches": ["us", "tw"], "cdns": "a068e7628dbf8fc14293e75f57360ab6"},
+        {"branches": ["cn"], "cdns": "d5c0cc5cab895e4f2fb3d18722665449"},
+        {"branches": ["kr"], "cdns": "83aaca7b9a570cd0f2712174ecbc0e5b"}
       ],
       "versionNumber": 155905,
       "versionString": "2.26.0.0.155905N"
@@ -26,16 +27,17 @@
       "build": {"name": "prometheus-2_26_0_0-155905", "token": "72190d27-aea6-48d4-adfb-d9714ffe266c"},
       "buildKey": "c9e38bec79a5827d9b3df4870f94dfea",
       "cdnKeyFile": {"name": "green/cdnkeys/b0b8abcddba4308a8cd47fcc40db3487"},
-      "definition": "296a58766036dcf57c6568d22120ae19",
+      "definition": "acaa00d65cedfea58d56cc8202ffcdd7",
       "keyRing": "3dabb1bf65a3a797ccc6eff63c51b509",
       "keyRingFile": {"name": "green/keyrings/3dabb1bf65a3a797ccc6eff63c51b509"},
-      "lastModified": "2026-12-10T06:33:25.000Z",
+      "lastModified": "2026-12-10T15:05:17.000Z",
       "path": "tpr/ovw",
       "productConfig": {"cdnPath": "", "hash": "3ac04cec5bcdf18c4a37e0bdc3c2a6a3"},
       "regions": [
-        {"branches": ["eu", "us", "tw"], "cdns": "74b83fe99fce42c4633a350c64d4f289"},
-        {"branches": ["cn"], "cdns": "a8c298f28e96d5d12cc94fb166476e70"},
-        {"branches": ["kr"], "cdns": "2a2ab2a4bddad3f25fe50f38bc3f2409"}
+        {"branches": ["eu"], "cdns": "a1e995e7c002c9d2eaa79bf5757c675a"},
+        {"branches": ["us", "tw"], "cdns": "a068e7628dbf8fc14293e75f57360ab6"},
+        {"branches": ["cn"], "cdns": "d5c0cc5cab895e4f2fb3d18722665449"},
+        {"branches": ["kr"], "cdns": "83aaca7b9a570cd0f2712174ecbc0e5b"}
       ],
       "versionNumber": 155905,
       "versionString": "2.26.0.0.155905"
@@ -46,16 +48,17 @@
       "build": {"name": "prometheus-2_26_0_0-155905-KR-NGSX-BNET", "token": "875fb1fc-07fe-4e92-8d71-034d989bb753"},
       "buildKey": "44f7d6ca55f77c14efcf630112118aeb",
       "cdnKeyFile": {"name": "green/cdnkeys/b0b8abcddba4308a8cd47fcc40db3487"},
-      "definition": "80be7770362f38229b968c315b3c6693",
+      "definition": "540c563f6c4d4adc19c13099239c81fa",
       "keyRing": "3dabb1bf65a3a797ccc6eff63c51b509",
       "keyRingFile": {"name": "green/keyrings/3dabb1bf65a3a797ccc6eff63c51b509"},
-      "lastModified": "2026-12-10T06:33:26.000Z",
+      "lastModified": "2026-12-10T15:05:17.000Z",
       "path": "tpr/ovw",
       "productConfig": {"cdnPath": "", "hash": "d7a387e0a9e5d95db9d51dd212d3084c"},
       "regions": [
-        {"branches": ["eu", "us", "tw"], "cdns": "74b83fe99fce42c4633a350c64d4f289"},
-        {"branches": ["cn"], "cdns": "a8c298f28e96d5d12cc94fb166476e70"},
-        {"branches": ["kr"], "cdns": "2a2ab2a4bddad3f25fe50f38bc3f2409"}
+        {"branches": ["eu"], "cdns": "a1e995e7c002c9d2eaa79bf5757c675a"},
+        {"branches": ["us", "tw"], "cdns": "a068e7628dbf8fc14293e75f57360ab6"},
+        {"branches": ["cn"], "cdns": "d5c0cc5cab895e4f2fb3d18722665449"},
+        {"branches": ["kr"], "cdns": "83aaca7b9a570cd0f2712174ecbc0e5b"}
       ],
       "versionNumber": 155905,
       "versionString": "2.26.0.0.155905KB"

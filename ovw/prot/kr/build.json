@@ -3,16 +3,17 @@
   "build": {"name": "prometheus-1_64_1_0-86609-PTR", "token": "b449fc33-1a71-43c3-87bd-197cf894df7d"},
   "buildKey": "5feb299b72497fab4eb728473fa95462",
   "cdnKeyFile": {"name": "green/cdnkeys/5b8de8da59e8056cf5f772f1d69262aa"},
-  "definition": "d780b34dbfe280335985965b4f704b37",
+  "definition": "53cb2a1bfa63310b0226ba69b8df88d4",
   "keyRing": "3dabb1bf65a3a797ccc6eff63c51b509",
   "keyRingFile": {"name": "green/keyrings/3dabb1bf65a3a797ccc6eff63c51b509"},
-  "lastModified": "2026-12-10T06:33:30.000Z",
+  "lastModified": "2026-12-10T15:05:22.000Z",
   "path": "tpr/ovw",
   "productConfig": {"cdnPath": "", "hash": "b425e8c8f43ecabc4fc254ee92d28d72"},
   "regions": [
-    {"branches": ["eu", "us", "tw"], "cdns": "74b83fe99fce42c4633a350c64d4f289"},
-    {"branches": ["cn"], "cdns": "a8c298f28e96d5d12cc94fb166476e70"},
-    {"branches": ["kr"], "cdns": "2a2ab2a4bddad3f25fe50f38bc3f2409"}
+    {"branches": ["eu"], "cdns": "a1e995e7c002c9d2eaa79bf5757c675a"},
+    {"branches": ["us", "tw"], "cdns": "a068e7628dbf8fc14293e75f57360ab6"},
+    {"branches": ["cn"], "cdns": "d5c0cc5cab895e4f2fb3d18722665449"},
+    {"branches": ["kr"], "cdns": "83aaca7b9a570cd0f2712174ecbc0e5b"}
   ],
   "versionNumber": 86609,
   "versionString": "1.64.1.0.86609"

@@ -21,20 +21,20 @@
     {
       "armadilloKey": "",
       "branches": ["kr"],
-      "build": {"name": "trunk_30397369_zul_full_bnet_v10_dev_r2", "token": "20481b6f-9d61-4fd0-b6ae-69d9cf23a327"},
-      "buildKey": "a8adc0c839cbd3f79e32320f1cb3deb8",
+      "build": {"name": "trunk_30441446_zul_full_bnet_v10_dev", "token": "31c3bcdd-780f-4382-8b93-cd6b65fc0f80"},
+      "buildKey": "73846b2b6627d18aae421db6f1e2d247",
       "cdnKeyFile": {"name": "green/cdnkeys/972470f7d64690df041fd24457b9fff7"},
-      "definition": "dc9f99766fa09521254afaa55074fb95",
+      "definition": "9eb3377a98ae70e3168313f875943bb0",
       "keyRing": "",
-      "lastModified": "2026-12-09T15:04:50.000Z",
+      "lastModified": "2026-12-11T16:09:51.000Z",
       "path": "tpr/cornv",
       "productConfig": {"cdnPath": "", "hash": "d401bc29fd2ffaa25df7c24da92b75ce"},
       "regions": [
         {"branches": ["eu"], "cdns": "084aea14e8342085ace15de6e8a53b72"},
         {"branches": ["us"], "cdns": "ad298166bc8896ec90ad1cff7b693bd5"}
       ],
-      "versionNumber": 30397369,
-      "versionString": "0.0.0.30397369d"
+      "versionNumber": 30441446,
+      "versionString": "0.0.0.30441446d"
     },
     {
       "armadilloKey": "",

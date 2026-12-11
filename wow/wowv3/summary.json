@@ -2,22 +2,21 @@
   "builds": [
     {
       "armadilloKey": "",
-      "branches": ["cn", "eu", "kr", "tw", "us"],
-      "build": {"name": "WOW-71263patch12.1.7_Vendor3", "token": "69da21b4-4b19-47a3-8c74-8652828afc40"},
-      "buildKey": "2e368f4733660fa3dddea19310876c8a",
+      "branches": ["us"],
+      "build": {"name": "WOW-71401patch12.1.7_Vendor3", "token": "4f6cca52-f017-4fd4-8b72-d2b98674aff1"},
+      "buildKey": "649a8bf602a77a18cece8a0661479c1d",
       "cdnKeyFile": {"name": "green/cdnkeys/6c4384b2d8faa871fe244984165497a6"},
-      "definition": "498bfdc0afb8ce92cc5a1cf2cb42ed2f",
+      "definition": "76042ef94fc38c89fcec568bc118732f",
       "keyRing": "",
-      "lastModified": "2026-12-04T23:08:35.000Z",
-      "path": "tpr/wowv",
-      "productConfig": {"cdnPath": "", "hash": "cf360929ce16bb0d52f1020676c3fc5a"},
+      "lastModified": "2026-12-11T22:59:34.000Z",
+      "path": "tpr/wowv/2",
+      "productConfig": {"cdnPath": "", "hash": "8964e1f2fafb09eccfe3673eafc8cd53"},
       "regions": [
-        {"branches": ["kr"], "cdns": "0e52e616adbad7a6a5fa0a41741bb101"},
         {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"},
         {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"}
       ],
-      "versionNumber": 71263,
-      "versionString": "12.1.7.71263"
+      "versionNumber": 71401,
+      "versionString": "12.1.7.71401"
     }
   ],
   "infrastructure": false,

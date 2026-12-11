@@ -5,11 +5,11 @@
     "token": "3b413641-e6ee-4e5d-9faa-0d54667e3b95"
   },
   "buildKey": "fbbbf75611d5e36f0207e6fb4121f542",
-  "cdnKeyFile": {"name": "green/cdnkeys/4927c05d3fdab05f6e43d1bcffe6afc0"},
-  "definition": "b284890a257e3b1d5dfddc82c47ac68f",
+  "cdnKeyFile": {"name": "blue/cdnkeys/4927c05d3fdab05f6e43d1bcffe6afc0"},
+  "definition": "ad7c78287a9319cf5451bde8511b390b",
   "keyRing": "97ef149788e65724d94e9ddee1a5deb1",
-  "keyRingFile": {"name": "green/keyrings/97ef149788e65724d94e9ddee1a5deb1"},
-  "lastModified": "2026-12-04T23:01:32.000Z",
+  "keyRingFile": {"name": "blue/keyrings/97ef149788e65724d94e9ddee1a5deb1"},
+  "lastModified": "2026-12-11T21:12:51.000Z",
   "path": "tpr/auks",
   "productConfig": {"cdnPath": "", "hash": "9317e544cab150e9a879563cf013497b"},
   "regions": [

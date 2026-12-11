@@ -5,10 +5,10 @@
       "branches": ["cn", "eu", "kr", "tw", "us"],
       "build": {"name": "WOW-71313patch1.15.9_ClassicRetail", "token": "49e149eb-af65-4a8a-b464-22ea7414bfeb"},
       "buildKey": "e9ece7b81caa1e36953fda756d341de7",
-      "cdnKeyFile": {"name": "green/cdnkeys/af7a45eba13f72bda00654ff93a562cc"},
-      "definition": "dc7dd1826f4946e150cf9679f56d44d6",
+      "cdnKeyFile": {"name": "blue/cdnkeys/af7a45eba13f72bda00654ff93a562cc"},
+      "definition": "c2266ab6401a2469c9ec5ef55b6fdb30",
       "keyRing": "",
-      "lastModified": "2026-12-05T01:30:00.000Z",
+      "lastModified": "2026-12-10T19:15:40.000Z",
       "path": "tpr/wow",
       "productConfig": {"cdnPath": "", "hash": "c9934edfc8f217a2e01c47e4deae8454"},
       "regions": [

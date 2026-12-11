@@ -8,10 +8,10 @@
         "token": "2df220b1-6680-45d8-974d-666f6ac61645"
       },
       "buildKey": "a9c6fa78a480cae13b78d7e9765d9498",
-      "cdnKeyFile": {"name": "green/cdnkeys/9c527f2f1bdf8ca6d87fde7f52b63658"},
-      "definition": "d0903f0f665aee7b0954843d187bade0",
+      "cdnKeyFile": {"name": "blue/cdnkeys/9c527f2f1bdf8ca6d87fde7f52b63658"},
+      "definition": "1f56c3474cf2d3ecbc9e8215388316f6",
       "keyRing": "",
-      "lastModified": "2026-12-10T21:49:41.000Z",
+      "lastModified": "2026-12-11T21:16:54.000Z",
       "path": "tpr/auksv",
       "productConfig": {"cdnPath": "", "hash": "636764a676298e1f1c619ae7cf8a5303"},
       "regions": [

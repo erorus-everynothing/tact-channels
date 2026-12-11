@@ -8,10 +8,10 @@
         "token": "999063b9-d267-10c7-081e-93b41454cab8"
       },
       "buildKey": "1f1e13bdd5e373120df67cc823cbd4f8",
-      "cdnKeyFile": {"name": "green/cdnkeys/1fc39e48fbde33ba1aa0e59ac01942d6"},
-      "definition": "926d1c08383a545d0ffeba9e11931e29",
+      "cdnKeyFile": {"name": "blue/cdnkeys/1fc39e48fbde33ba1aa0e59ac01942d6"},
+      "definition": "244a2d243156b245f577604155754ed8",
       "keyRing": "",
-      "lastModified": "2026-12-08T23:28:21.000Z",
+      "lastModified": "2026-12-10T19:11:08.000Z",
       "path": "tpr/gryphonv",
       "productConfig": {"cdnPath": "", "hash": "5468b09a2a13dac08ed0b26208b178e9"},
       "regions": [

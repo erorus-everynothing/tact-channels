@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "prometheus-2_26_1_0-156311-probv2", "token": "7aa3ed29-2374-4365-983f-c7bff32837ca"},
   "buildKey": "68a4fa2de0dce731b1f5180084b7e892",
-  "cdnKeyFile": {"name": "green/cdnkeys/15412879ac41a2185317f9ee004da319"},
-  "definition": "81109226dc28ea72e510a3b28e59b2c1",
+  "cdnKeyFile": {"name": "blue/cdnkeys/15412879ac41a2185317f9ee004da319"},
+  "definition": "5ae13341a86f9cf2b19159e8527285e7",
   "keyRing": "",
-  "lastModified": "2026-12-11T13:06:21.000Z",
+  "lastModified": "2026-12-11T21:16:21.000Z",
   "path": "tpr/prov3/2",
   "productConfig": {"cdnPath": "", "hash": "2417b32e0384d560ca43fe10b951fad1"},
   "regions": [

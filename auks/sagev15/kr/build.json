@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "main_27671710_sat_clean_future_bnet_v15_dev", "token": "593a0c3d-fb89-4951-9b99-0cd5b50c8fec"},
   "buildKey": "f31bf6339027de6c2bba0db17b2fbcb9",
-  "cdnKeyFile": {"name": "green/cdnkeys/aacf7de439e8bb2648301edf6cb45b17"},
-  "definition": "aab6309c5f6e5d292210bfae2738b142",
+  "cdnKeyFile": {"name": "blue/cdnkeys/aacf7de439e8bb2648301edf6cb45b17"},
+  "definition": "842b26eedef1704d88e0acd927f51e0e",
   "keyRing": "",
-  "lastModified": "2026-12-10T16:41:32.000Z",
+  "lastModified": "2026-12-11T21:18:07.000Z",
   "path": "tpr/sagev",
   "productConfig": {"cdnPath": "", "hash": "b49958cd06c2c3cdca446db2e206e32f"},
   "regions": [

@@ -5,10 +5,10 @@
       "branches": ["us"],
       "build": {"name": "prometheus-2_27_1_0-156290-GM-prodev7", "token": "22fa4147-f9da-423b-b7da-013ef1068e20"},
       "buildKey": "bb3654312367d76612bd4dca9c6bda36",
-      "cdnKeyFile": {"name": "green/cdnkeys/ad5b1001e2700aab721793f94bef5df3"},
-      "definition": "ce933b64ae3cd4e68feb318f4b92b13f",
+      "cdnKeyFile": {"name": "blue/cdnkeys/ad5b1001e2700aab721793f94bef5df3"},
+      "definition": "063f0dee15b149ff31893f74cfd421c0",
       "keyRing": "",
-      "lastModified": "2026-12-10T16:36:28.000Z",
+      "lastModified": "2026-12-11T21:16:37.000Z",
       "path": "tpr/proc3",
       "productConfig": {"cdnPath": "", "hash": "61fd36a0180605b5ef5d4f3cd8d091f1"},
       "regions": [

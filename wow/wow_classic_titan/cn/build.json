@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "WOW-71312patch3.80.2_ClassicTitan", "token": "b3ab9bd1-8e13-4885-ba0d-75239addf46e"},
   "buildKey": "2c426ea46e2da903830027acfbf91cdd",
-  "cdnKeyFile": {"name": "green/cdnkeys/aa540d6d77fa9bc61f07a62f5911e245"},
-  "definition": "c7588ee9bd7eeb98153c8afe1b80b092",
+  "cdnKeyFile": {"name": "blue/cdnkeys/aa540d6d77fa9bc61f07a62f5911e245"},
+  "definition": "03b3ceaaf2853656bc5a171cc57a96c0",
   "keyRing": "",
-  "lastModified": "2026-12-05T01:17:51.000Z",
+  "lastModified": "2026-12-11T21:19:01.000Z",
   "path": "tpr/wow",
   "productConfig": {"cdnPath": "", "hash": "11a7ea270082c4636d7c2edbcda7ae94"},
   "regions": [

@@ -5,10 +5,10 @@
       "branches": ["eu", "us"],
       "build": {"name": "trunk_30397369_zul_mp_bnet_v17_dev", "token": "a47b0c69-aac0-43a1-af8e-f21509f1ad10"},
       "buildKey": "a1a5f536d3f343ab291d5548ed2166bf",
-      "cdnKeyFile": {"name": "green/cdnkeys/e029f80a2a33177768cc70224bc1ba77"},
-      "definition": "e1ad609ac0bf0f6e1381b5e10b1c9da4",
+      "cdnKeyFile": {"name": "blue/cdnkeys/e029f80a2a33177768cc70224bc1ba77"},
+      "definition": "dd3d713b9f87d9799479ed7de43bad47",
       "keyRing": "",
-      "lastModified": "2026-12-09T18:42:30.000Z",
+      "lastModified": "2026-12-11T21:14:16.000Z",
       "path": "tpr/cornv",
       "productConfig": {"cdnPath": "", "hash": "b671a39bf700bcb4534b2a3e26d28400"},
       "regions": [

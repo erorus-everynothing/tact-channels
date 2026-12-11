@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "main_28188640_sat_wz_season6_bnet_v22_dev", "token": "8476e67d-06cf-4d6a-993b-e9060a31f269"},
   "buildKey": "cf9f31a25014cba4c4921a28a89b0997",
-  "cdnKeyFile": {"name": "green/cdnkeys/81a69d45cc5b43d32effce9e290162b0"},
-  "definition": "1e266b14292434cb7e811fa8ba2e126c",
+  "cdnKeyFile": {"name": "blue/cdnkeys/81a69d45cc5b43d32effce9e290162b0"},
+  "definition": "756b80d6dddb34a031af8630a1f1213c",
   "keyRing": "",
-  "lastModified": "2026-12-10T16:40:18.000Z",
+  "lastModified": "2026-12-11T21:18:17.000Z",
   "path": "tpr/sagevb",
   "productConfig": {"cdnPath": "", "hash": "4a197a38d9783645f8c7546fe0505a50"},
   "regions": [

@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "release_28187636_cod25_season5_5_bnet_v24_dev", "token": "00663f94-17a4-43e4-8535-91e14ed93ee7"},
   "buildKey": "c7778cec5cd34a26454f4147c277277b",
-  "cdnKeyFile": {"name": "green/cdnkeys/149f18dee3964c4cda41b124e09be7f9"},
-  "definition": "452c50b09760f1f57734d447c8aa6e6b",
+  "cdnKeyFile": {"name": "blue/cdnkeys/149f18dee3964c4cda41b124e09be7f9"},
+  "definition": "1f7c3df9cbbf53ada1b1da29a81ee3f3",
   "keyRing": "",
-  "lastModified": "2026-12-10T16:40:20.000Z",
+  "lastModified": "2026-12-11T21:18:19.000Z",
   "path": "tpr/sagevb",
   "productConfig": {"cdnPath": "", "hash": "2d8f0da2062916b394bc8b87407d90ca"},
   "regions": [

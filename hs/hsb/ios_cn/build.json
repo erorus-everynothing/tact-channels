@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "260263_37.2.2", "token": "704e8d67-429a-d33b-56ff-ef94e2a8ef3f"},
   "buildKey": "607748b9adb3059a1c6457c5d89487f3",
-  "cdnKeyFile": {"name": "green/cdnkeys/724ae97eb40db38a33fda7791a18ab0c"},
-  "definition": "0277685206f39b6e8465c2fab25a7fb7",
+  "cdnKeyFile": {"name": "blue/cdnkeys/724ae97eb40db38a33fda7791a18ab0c"},
+  "definition": "7b2c5bd75ad9e393f696c647be2dba6c",
   "keyRing": "",
-  "lastModified": "2026-12-10T19:21:20.000Z",
+  "lastModified": "2026-12-11T21:15:05.000Z",
   "path": "tpr/hs",
   "productConfig": {"cdnPath": "", "hash": "2956fba9063a9c84784f1ed7a566fbe0"},
   "regions": [

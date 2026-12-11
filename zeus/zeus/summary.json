@@ -5,10 +5,10 @@
       "branches": ["eu", "kr", "us"],
       "build": {"name": "bo5_TU35_27007542B_signed_r_ship_r1", "token": "936c73f1-614d-4719-83d8-820b537db67b"},
       "buildKey": "4eb432f57128d0dbd2e4a26c7833a9f0",
-      "cdnKeyFile": {"name": "green/cdnkeys/abd420a180e1bec0c3ef08b7119c8a8c"},
-      "definition": "2a575a892c13edd0927e7712203a125f",
+      "cdnKeyFile": {"name": "blue/cdnkeys/abd420a180e1bec0c3ef08b7119c8a8c"},
+      "definition": "9430fedb876dc6935da51579100c242c",
       "keyRing": "",
-      "lastModified": "2026-12-04T23:08:40.000Z",
+      "lastModified": "2026-12-11T21:19:19.000Z",
       "path": "tpr/zeus",
       "productConfig": {"cdnPath": "", "hash": "0364fba9a0e261ded06bd72a5f1440c1"},
       "regions": [

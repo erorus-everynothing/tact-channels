@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "release_30420104_cod26_season2_bnet_v20_dev", "token": "99af045e-7cc2-4b03-a4af-505c9d07942d"},
   "buildKey": "a70010f88d9af25f0ba0d01c0e52e2bf",
-  "cdnKeyFile": {"name": "green/cdnkeys/10ca03d680e43fe6513297eec93aa72c"},
-  "definition": "54c0fee59982d2c552b57c32bfc6b2c2",
+  "cdnKeyFile": {"name": "blue/cdnkeys/10ca03d680e43fe6513297eec93aa72c"},
+  "definition": "649ab002acbb151e0030632771bcd431",
   "keyRing": "",
-  "lastModified": "2026-12-10T18:37:03.000Z",
+  "lastModified": "2026-12-11T21:17:36.000Z",
   "path": "tpr/rosev",
   "productConfig": {"cdnPath": "", "hash": "70baf70f15ea806d6812d41e9855d006"},
   "regions": [

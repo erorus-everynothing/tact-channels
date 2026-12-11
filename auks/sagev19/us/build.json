@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "release_26821066_sat_ihv_bnet_v19_vendor", "token": "6a528a74-84e9-4737-9f00-3b32c2f32c81"},
   "buildKey": "57f307ce5ef173fd40dc2115de4722ea",
-  "cdnKeyFile": {"name": "green/cdnkeys/a9460b9fcb56d3983e81713f7f86084d"},
-  "definition": "3682cb7bd5d5edbea4e3326d283cd93e",
+  "cdnKeyFile": {"name": "blue/cdnkeys/a9460b9fcb56d3983e81713f7f86084d"},
+  "definition": "c3db59a19a84170ed6e320d524fdf0aa",
   "keyRing": "",
-  "lastModified": "2026-12-10T16:41:36.000Z",
+  "lastModified": "2026-12-10T19:14:46.000Z",
   "path": "tpr/sagev",
   "productConfig": {"cdnPath": "", "hash": "1a4e38b64495c4ca6c56a63138ba4437"},
   "regions": [

@@ -5,10 +5,10 @@
     "token": "40c3ebd3-e0df-4ffb-81ba-7f08fd5a5d11"
   },
   "buildKey": "350b3c9337198c64d7fbf58c1633bca5",
-  "cdnKeyFile": {"name": "green/cdnkeys/60eea9b1b03e0e4e6484019f977a5460"},
-  "definition": "250b5071b9197796a028402824745eb7",
+  "cdnKeyFile": {"name": "blue/cdnkeys/60eea9b1b03e0e4e6484019f977a5460"},
+  "definition": "f9d21c4f471548eac7b564013a563682",
   "keyRing": "",
-  "lastModified": "2026-12-10T16:41:35.000Z",
+  "lastModified": "2026-12-10T19:14:44.000Z",
   "path": "tpr/sagev",
   "productConfig": {"cdnPath": "", "hash": "10ab78544eeb5997e74ef479af11b861"},
   "regions": [

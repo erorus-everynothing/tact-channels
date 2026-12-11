@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "WOW-71371patch12.2.0_PTR", "token": "a572ee0a-7356-4741-921d-0659c7df4683"},
   "buildKey": "e8feb9b91de3d2a56d82b1dc47362480",
-  "cdnKeyFile": {"name": "green/cdnkeys/60d157c4af3327a4a5a81b6919eb523e"},
-  "definition": "c21e6261438b9d0fe57a299fc878751a",
+  "cdnKeyFile": {"name": "blue/cdnkeys/60d157c4af3327a4a5a81b6919eb523e"},
+  "definition": "a1d6860ea4b99cb2d804ba64802567df",
   "keyRing": "",
-  "lastModified": "2026-12-10T02:51:02.000Z",
+  "lastModified": "2026-12-11T21:19:18.000Z",
   "path": "tpr/wow",
   "productConfig": {"cdnPath": "", "hash": "c5983bded94d708c1958dde1fa6dbf22"},
   "regions": [

@@ -5,10 +5,10 @@
       "branches": ["us"],
       "build": {"name": "fenwayvendordummy2", "token": "179bde51-e3fd-456a-a252-c29fb3800697"},
       "buildKey": "7fd327f96e531da89e8f2d359e186770",
-      "cdnKeyFile": {"name": "green/cdnkeys/f5e4c1533b1133070b440bf46b6a2d5e"},
-      "definition": "216d124a3b8739876c9695693c3649f2",
+      "cdnKeyFile": {"name": "blue/cdnkeys/f5e4c1533b1133070b440bf46b6a2d5e"},
+      "definition": "41eba39cdcb534437e58a5f940161e86",
       "keyRing": "",
-      "lastModified": "2026-12-10T16:43:05.000Z",
+      "lastModified": "2026-12-11T21:16:15.000Z",
       "path": "tpr/osiv/2",
       "productConfig": {"cdnPath": "", "hash": ""},
       "regions": [

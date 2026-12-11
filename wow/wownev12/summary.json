@@ -5,10 +5,10 @@
       "branches": ["cn"],
       "build": {"name": "WOW-71346patch1.60.1_NEVendor12", "token": "cfb19bb7-2c3d-40b5-88d2-636cdb374c3b"},
       "buildKey": "25cd96a855261139d8c834987dac06c1",
-      "cdnKeyFile": {"name": "green/cdnkeys/c836a922db938bb401a931a9b9937460"},
-      "definition": "e0d694c3810cc4574da2d1136f559ef6",
+      "cdnKeyFile": {"name": "blue/cdnkeys/c836a922db938bb401a931a9b9937460"},
+      "definition": "20df17f3104f6d441fd334adc1b5ce6e",
       "keyRing": "",
-      "lastModified": "2026-12-08T05:46:51.000Z",
+      "lastModified": "2026-12-11T21:19:11.000Z",
       "path": "tpr/wowvcn",
       "productConfig": {"cdnPath": "", "hash": "2dbc72ef87ca27a45a8c6929687dfc7f"},
       "regions": [

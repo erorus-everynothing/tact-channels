@@ -8,10 +8,10 @@
         "token": "6e1f4636-9b41-412f-bd0a-03e43adfa465"
       },
       "buildKey": "44ea19fbcaf0c9eaa564c269b34328af",
-      "cdnKeyFile": {"name": "green/cdnkeys/0f68cfd6d14f0b4231d99d781dba4770"},
-      "definition": "1ac767f90744d4d70a8bfaaf5bc18672",
+      "cdnKeyFile": {"name": "blue/cdnkeys/0f68cfd6d14f0b4231d99d781dba4770"},
+      "definition": "37e0e43267ea8aa9104f4925ba1eb7b5",
       "keyRing": "",
-      "lastModified": "2026-12-10T16:40:15.000Z",
+      "lastModified": "2026-12-11T21:17:18.000Z",
       "path": "tpr/sagevb",
       "productConfig": {"cdnPath": "", "hash": ""},
       "regions": [

@@ -5,10 +5,10 @@
       "branches": ["cn", "eu", "kr", "sg", "tw", "us", "xx"],
       "build": {"name": "WOW-71238patch12.1.7_PTR", "token": "2f50b2f4-b883-4dcc-9574-ef0477ae1ad4"},
       "buildKey": "f2bf66950c0915c656746ace89f91bd6",
-      "cdnKeyFile": {"name": "green/cdnkeys/e172cc2c85b22220ee27d32f0cc26ca5"},
-      "definition": "e3802cbe33b449b16b09262fb066e6a0",
+      "cdnKeyFile": {"name": "blue/cdnkeys/e172cc2c85b22220ee27d32f0cc26ca5"},
+      "definition": "d2dd9ad012042603e46d975402cafae6",
       "keyRing": "",
-      "lastModified": "2026-12-04T23:08:34.000Z",
+      "lastModified": "2026-12-11T21:19:17.000Z",
       "path": "tpr/wow",
       "productConfig": {"cdnPath": "", "hash": "8e1095475b945aa02fd3f2a2d22993b7"},
       "regions": [

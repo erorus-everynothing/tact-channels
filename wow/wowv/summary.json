@@ -5,10 +5,10 @@
       "branches": ["us"],
       "build": {"name": "wow-vendor", "token": "91c57fe0-23ef-465d-91e4-aa2cfd9466d3"},
       "buildKey": "8f849316ca969c157cf14b40cec6cd33",
-      "cdnKeyFile": {"name": "green/cdnkeys/bdb2e9c9751beaa0e370280d4c8fdc81"},
-      "definition": "e0b9273de1be96ba65bf84d936146071",
+      "cdnKeyFile": {"name": "blue/cdnkeys/bdb2e9c9751beaa0e370280d4c8fdc81"},
+      "definition": "625d478a03b4a8fecd4056873421b8ec",
       "keyRing": "",
-      "lastModified": "2026-12-10T00:58:54.000Z",
+      "lastModified": "2026-12-11T21:19:17.000Z",
       "path": "tpr/wowv/2",
       "productConfig": {"cdnPath": "", "hash": "69556b69a62f783ec138b88ee6cefd35"},
       "regions": [

@@ -5,10 +5,10 @@
       "branches": ["eu", "kr", "us"],
       "build": {"name": "SeaOfThieves_2.154.3573.0", "token": "2e03fd45-6159-4262-93eb-5c52cb242edd"},
       "buildKey": "54d2d8fc81451adc060ad666b4caba72",
-      "cdnKeyFile": {"name": "green/cdnkeys/e93ba07aba32018f188bdd3547e50356"},
-      "definition": "2b9a6c189937917203145efcccd18434",
+      "cdnKeyFile": {"name": "blue/cdnkeys/e93ba07aba32018f188bdd3547e50356"},
+      "definition": "bdf24c70a69f38a06a178469e6a644d8",
       "keyRing": "",
-      "lastModified": "2026-12-08T11:43:10.000Z",
+      "lastModified": "2026-12-11T21:18:33.000Z",
       "path": "tpr/scorrc",
       "productConfig": {"cdnPath": "", "hash": "a87c633877eaa354107ac1fd3d8a9096"},
       "regions": [

@@ -3,6 +3,24 @@
     {
       "armadilloKey": "",
       "branches": ["eu"],
+      "build": {"name": "trunk_30421391_rex_autobuild_mp_bnet_v1_dev", "token": "36b387da-ffcc-495f-a0dd-3369de18bb87"},
+      "buildKey": "8fe464876d4353f6cd2cb195514443a4",
+      "cdnKeyFile": {"name": "blue/cdnkeys/761feba9dacad85f7fc590804354ed84"},
+      "definition": "0f0b9b339e52fbecc644d95087ab7e9d",
+      "keyRing": "",
+      "lastModified": "2026-12-11T21:17:21.000Z",
+      "path": "tpr/rosev",
+      "productConfig": {"cdnPath": "", "hash": "b95748a7bfebc705424b660d3ba96900"},
+      "regions": [
+        {"branches": ["us"], "cdns": "ad298166bc8896ec90ad1cff7b693bd5"},
+        {"branches": ["eu"], "cdns": "084aea14e8342085ace15de6e8a53b72"}
+      ],
+      "versionNumber": 30421391,
+      "versionString": "0.0.0.30421391d"
+    },
+    {
+      "armadilloKey": "",
+      "branches": ["kr"],
       "build": {"name": "trunk_30397433_rex_autobuild_mp_bnet_v1_dev", "token": "c02d8bc1-e53f-422c-b214-1ef57c939a23"},
       "buildKey": "d9380f39dfdd1120e919a61a1de3de0a",
       "cdnKeyFile": {"name": "blue/cdnkeys/761feba9dacad85f7fc590804354ed84"},
@@ -20,39 +38,21 @@
     },
     {
       "armadilloKey": "",
-      "branches": ["kr"],
-      "build": {"name": "trunk_30355614_rex_autobuild_mp_bnet_v1_dev", "token": "4b71ca8e-63b5-4a45-bd39-8bf6b22dc185"},
-      "buildKey": "f8d195ba6ee71f1ddf28fd41e095c0d1",
-      "cdnKeyFile": {"name": "blue/cdnkeys/761feba9dacad85f7fc590804354ed84"},
-      "definition": "669a7db33278fa3e4974e66cbc8cc5cc",
-      "keyRing": "",
-      "lastModified": "2026-12-11T21:17:20.000Z",
-      "path": "tpr/rosev",
-      "productConfig": {"cdnPath": "", "hash": "c497e5dcfb4cc7b9ccc440064597c674"},
-      "regions": [
-        {"branches": ["us"], "cdns": "ad298166bc8896ec90ad1cff7b693bd5"},
-        {"branches": ["eu"], "cdns": "084aea14e8342085ace15de6e8a53b72"}
-      ],
-      "versionNumber": 30355614,
-      "versionString": "0.0.0.30355614d"
-    },
-    {
-      "armadilloKey": "",
       "branches": ["us"],
-      "build": {"name": "trunk_30421391_rex_autobuild_mp_bnet_v1_dev", "token": "36b387da-ffcc-495f-a0dd-3369de18bb87"},
-      "buildKey": "8fe464876d4353f6cd2cb195514443a4",
+      "build": {"name": "trunk_30471291_rex_autobuild_mp_bnet_v1_dev", "token": "28de66bb-bccf-4297-9d09-65ebf683924d"},
+      "buildKey": "b92ad0a7b3651acfc349de53ec1d6042",
       "cdnKeyFile": {"name": "blue/cdnkeys/761feba9dacad85f7fc590804354ed84"},
-      "definition": "0f0b9b339e52fbecc644d95087ab7e9d",
+      "definition": "0203e88838cab16fda374526b864bc21",
       "keyRing": "",
-      "lastModified": "2026-12-11T21:17:21.000Z",
+      "lastModified": "2026-12-14T20:09:21.000Z",
       "path": "tpr/rosev",
       "productConfig": {"cdnPath": "", "hash": "b95748a7bfebc705424b660d3ba96900"},
       "regions": [
         {"branches": ["us"], "cdns": "ad298166bc8896ec90ad1cff7b693bd5"},
         {"branches": ["eu"], "cdns": "084aea14e8342085ace15de6e8a53b72"}
       ],
-      "versionNumber": 30421391,
-      "versionString": "0.0.0.30421391d"
+      "versionNumber": 30471291,
+      "versionString": "0.0.0.30471291d"
     }
   ],
   "infrastructure": false,

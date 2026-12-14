@@ -1,10 +1,10 @@
 {
   "path": "blue/",
   "public": {
-    "channel": "a4bd7e66fb420daa1a8b899fc0824a91"
+    "channel": "a2f42cae0b74c241a29f451cd89c79dc"
   },
-  "lastModified": "2026-12-14T23:34:40.000Z",
-  "pointerLastModified": "2026-12-14T23:34:41.000Z",
+  "lastModified": "2026-12-14T23:37:41.000Z",
+  "pointerLastModified": "2026-12-14T23:37:42.000Z",
   "products": {
     "agent": [
       "agent",
@@ -507,6 +507,7 @@
       "prolocv4",
       "proms",
       "prot",
+      "prott",
       "proutr",
       "prov",
       "provac",

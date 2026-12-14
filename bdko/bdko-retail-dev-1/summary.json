@@ -3,21 +3,21 @@
     {
       "armadilloKey": "",
       "branches": ["eu", "kr", "us"],
-      "build": {"name": "bdk_1.7.0", "token": "9c8a842f-8143-4b76-987c-ea7c3f7c6cab"},
-      "buildKey": "f45160ae75cbafad68a0f6b3300a5cb6",
+      "build": {"name": "bdk_1.8.0-rc2", "token": "d6442b90-e8af-4d8e-bd8d-f806a1826164"},
+      "buildKey": "c887047aa05ef0c1e778f270542f3b83",
       "cdnKeyFile": {"name": "blue/cdnkeys/3e9ff43c9e0c55c651340490d172fef1"},
-      "definition": "af2a744d2665ec22ec3a92743cec1cd3",
+      "definition": "089ea931f1f936234ae5e579896905a9",
       "keyRing": "8cdb018d4fc957abaa88a110409afaca",
       "keyRingFile": {"name": "blue/keyrings/8cdb018d4fc957abaa88a110409afaca"},
-      "lastModified": "2026-12-11T21:13:25.000Z",
+      "lastModified": "2026-12-14T19:42:09.000Z",
       "path": "tpr/bdkodev/1",
       "productConfig": {"cdnPath": "", "hash": "c474413fcc73a5e955536fe01ea42c7b"},
       "regions": [
         {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"},
         {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"}
       ],
-      "versionNumber": 131460,
-      "versionString": "Battle.net Development Kit 1.7.0"
+      "versionNumber": 133388,
+      "versionString": "Battle.net Development Kit 1.8.0-rc2"
     }
   ],
   "infrastructure": false,

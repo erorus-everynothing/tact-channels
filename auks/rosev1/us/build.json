@@ -1,17 +1,17 @@
 {
   "armadilloKey": "",
-  "build": {"name": "trunk_30471291_rex_autobuild_mp_bnet_v1_dev", "token": "28de66bb-bccf-4297-9d09-65ebf683924d"},
-  "buildKey": "b92ad0a7b3651acfc349de53ec1d6042",
+  "build": {"name": "trunk_30491090_rex_autobuild_mp_bnet_v1_dev", "token": "7051273d-2571-4433-9b05-9badf7d19d1a"},
+  "buildKey": "ec50d9dfd7ab7d8f64ee0da60203bbff",
   "cdnKeyFile": {"name": "blue/cdnkeys/761feba9dacad85f7fc590804354ed84"},
-  "definition": "0203e88838cab16fda374526b864bc21",
+  "definition": "6d1cab6f85ba31e7c96f4caef3c91783",
   "keyRing": "",
-  "lastModified": "2026-12-14T20:09:21.000Z",
+  "lastModified": "2026-12-15T15:01:01.000Z",
   "path": "tpr/rosev",
   "productConfig": {"cdnPath": "", "hash": "b95748a7bfebc705424b660d3ba96900"},
   "regions": [
     {"branches": ["us"], "cdns": "ad298166bc8896ec90ad1cff7b693bd5"},
     {"branches": ["eu"], "cdns": "084aea14e8342085ace15de6e8a53b72"}
   ],
-  "versionNumber": 30471291,
-  "versionString": "0.0.0.30471291d"
+  "versionNumber": 30491090,
+  "versionString": "0.0.0.30491090d"
 }

@@ -16,12 +16,12 @@
         "kr",
         "us"
       ],
-      "build": {"name": "260263_37.2.2", "token": "704e8d67-429a-d33b-56ff-ef94e2a8ef3f"},
-      "buildKey": "607748b9adb3059a1c6457c5d89487f3",
+      "build": {"name": "260747_37.2.2", "token": "036e94e4-0cb3-7a93-5a05-ce42a6039c30"},
+      "buildKey": "637b5302424e186d75e446d89f36071e",
       "cdnKeyFile": {"name": "blue/cdnkeys/724ae97eb40db38a33fda7791a18ab0c"},
-      "definition": "7b2c5bd75ad9e393f696c647be2dba6c",
+      "definition": "79b7e181b5e70ef699b4f2e44bf9d13c",
       "keyRing": "",
-      "lastModified": "2026-12-11T21:15:05.000Z",
+      "lastModified": "2026-12-15T20:24:40.000Z",
       "path": "tpr/hs",
       "productConfig": {"cdnPath": "", "hash": "2956fba9063a9c84784f1ed7a566fbe0"},
       "regions": [
@@ -30,8 +30,8 @@
         {"branches": ["kr"], "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"},
         {"branches": ["cn"], "cdns": "3b1ed235e69dc0bab6b9d3a760e77297"}
       ],
-      "versionNumber": 260263,
-      "versionString": "37.2.2.260263.258741"
+      "versionNumber": 260747,
+      "versionString": "37.2.2.260747.258741"
     }
   ],
   "infrastructure": false,

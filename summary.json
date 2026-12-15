@@ -1,10 +1,10 @@
 {
   "path": "blue/",
   "public": {
-    "channel": "7477404aaead5773d231bef861726cdc"
+    "channel": "c9f55bd8f75e0ff0cd6b0a5c1ebe48cf"
   },
-  "lastModified": "2026-12-15T18:59:24.000Z",
-  "pointerLastModified": "2026-12-15T18:59:25.000Z",
+  "lastModified": "2026-12-15T19:18:11.000Z",
+  "pointerLastModified": "2026-12-15T19:18:13.000Z",
   "products": {
     "agent": [
       "agent",
@@ -413,8 +413,7 @@
       "herot"
     ],
     "hs": [
-      "hsb",
-      "hsrc"
+      "hsb"
     ],
     "lazr": [
       "lazr",

@@ -5,17 +5,17 @@
       "branches": ["us"],
       "build": {"name": "Live-DEV-2", "token": "4117c23e-8000-451c-812f-8b0d6d827bf6"},
       "buildKey": "3756871d59bedeb56fec443bdda613ef",
-      "cdnKeyFile": {"name": "blue/cdnkeys/009c2b183598a11e1163a69a26588596"},
-      "definition": "a924665140d663209caed1e260895640",
+      "cdnKeyFile": {"name": "green/cdnkeys/009c2b183598a11e1163a69a26588596"},
+      "definition": "ad311646709208a1409d429300642c30",
       "keyRing": "",
-      "lastModified": "2026-12-16T18:42:04.000Z",
+      "lastModified": "2026-12-16T21:46:23.000Z",
       "path": "tpr/hsdev/2",
       "productConfig": {"cdnPath": "", "hash": "27cdcb1d6cbb6cd86219ea53fdf61589"},
       "regions": [
         {"branches": ["kr"], "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"},
+        {"branches": ["cn"], "cdns": "3b1ed235e69dc0bab6b9d3a760e77297"},
         {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"},
-        {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"},
-        {"branches": ["cn"], "cdns": "3b1ed235e69dc0bab6b9d3a760e77297"}
+        {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"}
       ],
       "versionNumber": 1,
       "versionString": "0.0.0"

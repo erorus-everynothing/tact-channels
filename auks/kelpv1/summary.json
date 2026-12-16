@@ -5,10 +5,10 @@
       "branches": ["eu", "kr", "us"],
       "build": {"name": "trunk_30483049_kra_clean_bnet_v1_dev", "token": "e2412223-4568-4499-b08a-0d8b4ef5b760"},
       "buildKey": "2a969abf7d786138d2b2950108771c48",
-      "cdnKeyFile": {"name": "blue/cdnkeys/cda8cce0302edf43d8e8e60cf67986a9"},
-      "definition": "afd88c441e4586b2d90a4f9dde093b68",
+      "cdnKeyFile": {"name": "green/cdnkeys/cda8cce0302edf43d8e8e60cf67986a9"},
+      "definition": "0cda176e8482c3013f922bfe887a5cef",
       "keyRing": "",
-      "lastModified": "2026-12-15T14:59:20.000Z",
+      "lastModified": "2026-12-16T21:46:24.000Z",
       "path": "tpr/kelpv",
       "productConfig": {"cdnPath": "", "hash": "b175c78cba9294cbe1dd572dbc43d684"},
       "regions": [

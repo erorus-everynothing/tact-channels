@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "Live-Event-3", "token": "e10b9c77-3edf-44e7-a46d-e3aa5163b9b4"},
   "buildKey": "e27cbf2783b143a791f6f0ee3a2d59f1",
-  "cdnKeyFile": {"name": "blue/cdnkeys/506a4bf6ba24e1e821e6bbfa32e022ad"},
-  "definition": "d8180334acc8d8c2fde48dbaa55c9fb1",
+  "cdnKeyFile": {"name": "green/cdnkeys/506a4bf6ba24e1e821e6bbfa32e022ad"},
+  "definition": "89d3e2ae36171dbf5b0a3081e11ae4b4",
   "keyRing": "",
-  "lastModified": "2026-12-16T16:53:40.000Z",
+  "lastModified": "2026-12-16T21:46:23.000Z",
   "path": "tpr/hse/3",
   "productConfig": {"cdnPath": "", "hash": "46a56d84915fa5683104fc4061be838b"},
   "regions": [

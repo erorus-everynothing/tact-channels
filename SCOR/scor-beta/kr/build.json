@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "SeaOfThievesInsider_1.154.5457.0", "token": "4366fef7-32d8-4bc1-9874-cb938cfef2af"},
   "buildKey": "b859daaf5f186b0f4309001ed8b59020",
-  "cdnKeyFile": {"name": "blue/cdnkeys/4f0d3583f0fbba7930e54115c11eb976"},
-  "definition": "9230dd04e0fd17e05193b8ef7704d94d",
+  "cdnKeyFile": {"name": "green/cdnkeys/4f0d3583f0fbba7930e54115c11eb976"},
+  "definition": "dd077632b55758f330e3a43b532616f8",
   "keyRing": "",
-  "lastModified": "2026-12-15T10:08:22.000Z",
+  "lastModified": "2026-12-16T21:49:39.000Z",
   "path": "tpr/scor",
   "productConfig": {"cdnPath": "", "hash": "f5fbe84c6b975d34bdc93e3ccdff63c4"},
   "regions": [

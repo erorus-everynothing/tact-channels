@@ -5,10 +5,10 @@
       "branches": ["eu", "kr", "us"],
       "build": {"name": "dummy-prott", "token": "afde242e-672f-424f-937f-e60b8d607478"},
       "buildKey": "62ef61b475d95fe0983df5b1afa305f9",
-      "cdnKeyFile": {"name": "blue/cdnkeys/43719b30e654d04407bde4a6deb52ca2"},
-      "definition": "f31ee556a86a6c255bcbfbe9d54d68bc",
+      "cdnKeyFile": {"name": "green/cdnkeys/43719b30e654d04407bde4a6deb52ca2"},
+      "definition": "51f121fed0f967a949a8cd5cd36ebc07",
       "keyRing": "",
-      "lastModified": "2026-12-14T23:37:31.000Z",
+      "lastModified": "2026-12-16T21:47:50.000Z",
       "path": "tpr/ovw",
       "productConfig": {"cdnPath": "", "hash": "566e30f4021fdc3a375afc908d1f56cb"},
       "regions": [

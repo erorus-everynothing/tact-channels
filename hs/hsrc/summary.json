@@ -5,10 +5,10 @@
       "branches": ["us"],
       "build": {"name": "Live-RC-2", "token": "0edfe396-55b5-4bd2-b5d6-568ac69ae625"},
       "buildKey": "8dbff21fa7c7e0799ebac764087d492c",
-      "cdnKeyFile": {"name": "blue/cdnkeys/8088b3272713cc20434f6c3062bb8dc7"},
-      "definition": "2048f26eb3a9b1d0690651cfd3ce53b7",
+      "cdnKeyFile": {"name": "green/cdnkeys/8088b3272713cc20434f6c3062bb8dc7"},
+      "definition": "a09565ff064022fb4ae22d53505e0a31",
       "keyRing": "",
-      "lastModified": "2026-12-15T23:41:03.000Z",
+      "lastModified": "2026-12-16T21:46:24.000Z",
       "path": "tpr/hslrc/2",
       "productConfig": {"cdnPath": "", "hash": "f624929552a239f118113fea52f087aa"},
       "regions": [

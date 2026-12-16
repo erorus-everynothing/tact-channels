@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "74542_Win64Client_3_3_1", "token": "68897a62-86c4-47f3-8e1e-7048296e4a23"},
   "buildKey": "138f893edd7ec85c3164f0a714f3b21c",
-  "cdnKeyFile": {"name": "blue/cdnkeys/3f99d14dc207c44852ca2ebd594dc77a"},
-  "definition": "170bf26ae7c73415c7e07ed0a33862ba",
+  "cdnKeyFile": {"name": "green/cdnkeys/3f99d14dc207c44852ca2ebd594dc77a"},
+  "definition": "3cb3b01e7814823a1388031b0471f185",
   "keyRing": "",
-  "lastModified": "2026-12-15T18:00:29.000Z",
+  "lastModified": "2026-12-16T21:45:38.000Z",
   "path": "tpr/fenris",
   "productConfig": {"cdnPath": "", "hash": "a1463afaad42bd7fc0292d894afca9c1"},
   "regions": [

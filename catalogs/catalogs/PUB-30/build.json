@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "4c94242c80bfaa705f597acee82384c9-5325", "token": "85a963df-bd08-4cab-9eeb-ae000cbd9b48"},
   "buildKey": "8ee7066c70cf906220edc72137ea4935",
-  "cdnKeyFile": {"name": "blue/cdnkeys/654c41d9311e342acbd1395b83ce34b0"},
-  "definition": "02ad934d63861327678487ae43e796ed",
+  "cdnKeyFile": {"name": "green/cdnkeys/654c41d9311e342acbd1395b83ce34b0"},
+  "definition": "9130b9a4da7af707ce5c1447e2eb8d6e",
   "keyRing": "",
-  "lastModified": "2026-12-16T18:40:22.000Z",
+  "lastModified": "2026-12-16T21:45:24.000Z",
   "path": "tpr/catalogs",
   "productConfig": {"cdnPath": "", "hash": ""},
   "regions": [

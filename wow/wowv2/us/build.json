@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "WOW-71432patch12.2.0_Vendor2", "token": "5decacdf-6c76-481a-8e86-111bb9729361"},
   "buildKey": "f6723e40b8d8f1f7c1856c2889eea539",
-  "cdnKeyFile": {"name": "blue/cdnkeys/99e1b8c5c0949f6b4f7f17f9481deed5"},
-  "definition": "7837896337d47704c4025d9fce5976a0",
+  "cdnKeyFile": {"name": "green/cdnkeys/99e1b8c5c0949f6b4f7f17f9481deed5"},
+  "definition": "62e694d6aa1dd255a6344e58d2b48468",
   "keyRing": "",
-  "lastModified": "2026-12-14T19:37:52.000Z",
+  "lastModified": "2026-12-16T21:50:16.000Z",
   "path": "tpr/wowv/2",
   "productConfig": {"cdnPath": "", "hash": "717a628e8063a3291c828caef2b5786d"},
   "regions": [

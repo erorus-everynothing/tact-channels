@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "WOW-71321patch2.5.6_ClassicPTR", "token": "abe8f2df-b633-4a4f-a24b-9c755c4f4dff"},
   "buildKey": "4963c4d61ce1ca67878d37b1b2de1914",
-  "cdnKeyFile": {"name": "blue/cdnkeys/7a72f88b6b2fd952598d34c8d533f970"},
-  "definition": "8b17c715105a816c7cf075ab0360a0df",
+  "cdnKeyFile": {"name": "green/cdnkeys/7a72f88b6b2fd952598d34c8d533f970"},
+  "definition": "1637b5d80a956e6c846b897835d6fd75",
   "keyRing": "",
-  "lastModified": "2026-12-14T23:34:31.000Z",
+  "lastModified": "2026-12-16T21:50:02.000Z",
   "path": "tpr/wow",
   "productConfig": {"cdnPath": "", "hash": "078e6fc7e9562636d078c827b9a59547"},
   "regions": [

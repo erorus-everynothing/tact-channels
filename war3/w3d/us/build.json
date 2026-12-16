@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "3.0.1.24452-live-dev", "token": "d98b6ecb-0914-4ff9-a2a6-31bc95929ac1"},
   "buildKey": "a573a6e8aa5aa3a24e380dd84b019db6",
-  "cdnKeyFile": {"name": "blue/cdnkeys/c3bdf2cfe733b9d488daefb7030ad935"},
-  "definition": "e0ad23d199d29e48a5c50782e1204b4a",
+  "cdnKeyFile": {"name": "green/cdnkeys/c3bdf2cfe733b9d488daefb7030ad935"},
+  "definition": "81857f1e6ce568d08caa063ba80381ef",
   "keyRing": "",
-  "lastModified": "2026-12-16T00:34:21.000Z",
+  "lastModified": "2026-12-16T21:49:54.000Z",
   "path": "tpr/war3-live-dev/",
   "productConfig": {"cdnPath": "", "hash": "979aa7477e04827d0dbd381816302dc7"},
   "regions": [

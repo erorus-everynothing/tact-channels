@@ -5,10 +5,10 @@
       "branches": ["eu", "kr", "us"],
       "build": {"name": "1.0.2.3117-retail", "token": "333a88ce-18d1-4381-a79f-178d70030456"},
       "buildKey": "3fe1d0025109912784f8df31a924c8a7",
-      "cdnKeyFile": {"name": "blue/cdnkeys/5231e146a60513bcbf95aacac85d3d73"},
-      "definition": "034848a18fb305b3ace9de09b306dc8d",
+      "cdnKeyFile": {"name": "green/cdnkeys/5231e146a60513bcbf95aacac85d3d73"},
+      "definition": "3fb710323c9fba2fbc42260ce5d7bace",
       "keyRing": "",
-      "lastModified": "2026-12-15T22:36:30.000Z",
+      "lastModified": "2026-12-16T21:49:52.000Z",
       "path": "tpr/w2r-live",
       "productConfig": {"cdnPath": "", "hash": "92c79e0f6ab9b69c7d3b6d512006ae1c"},
       "regions": [

@@ -5,10 +5,10 @@
       "branches": ["eu", "kr", "tw", "us"],
       "build": {"name": "WOW-71509patch12.2.0_XPTR", "token": "a3ea7d1d-44bf-42be-89fe-afc55b5c14aa"},
       "buildKey": "00472f71447f078dcd312d729b955c51",
-      "cdnKeyFile": {"name": "blue/cdnkeys/60d157c4af3327a4a5a81b6919eb523e"},
-      "definition": "7a2a84582cb1b5264cdbb94ca4de2c90",
+      "cdnKeyFile": {"name": "green/cdnkeys/60d157c4af3327a4a5a81b6919eb523e"},
+      "definition": "975d5ac14a6e47158a5d7978706ed2b2",
       "keyRing": "",
-      "lastModified": "2026-12-15T22:30:28.000Z",
+      "lastModified": "2026-12-16T21:50:17.000Z",
       "path": "tpr/wow",
       "productConfig": {"cdnPath": "", "hash": "c5983bded94d708c1958dde1fa6dbf22"},
       "regions": [

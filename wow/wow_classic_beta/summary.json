@@ -5,10 +5,10 @@
       "branches": ["eu", "kr", "tw", "us"],
       "build": {"name": "WOW-71347patch1.60.2_PTR", "token": "e4c1e3a5-2aa0-4667-a087-65c7c095442c"},
       "buildKey": "98ba3fcec234f806d9f5cf631c85dd4f",
-      "cdnKeyFile": {"name": "blue/cdnkeys/f8ef49c8a3469ab6ca05997e7170937e"},
-      "definition": "257667ff29bdcb617cc81cbca3813fb4",
+      "cdnKeyFile": {"name": "green/cdnkeys/f8ef49c8a3469ab6ca05997e7170937e"},
+      "definition": "f8c145b785650987222319add99b162f",
       "keyRing": "",
-      "lastModified": "2026-12-15T23:40:01.000Z",
+      "lastModified": "2026-12-16T21:50:01.000Z",
       "path": "tpr/wow",
       "productConfig": {"cdnPath": "", "hash": "108527c1edc1b0ec132f0ef952109762"},
       "regions": [

@@ -2,10 +2,10 @@
   "armadilloKey": "",
   "build": {"name": "WOW-71427patch1.60.1_Retail", "token": "0f4d111f-dc52-466d-84b5-60bb316ab987"},
   "buildKey": "8ef148828ac83e009f604e5db1c4eddb",
-  "cdnKeyFile": {"name": "blue/cdnkeys/47a40ae43f96f21392005d0f6a3e0bc4"},
-  "definition": "3b389eb5523d6d39eaecdf0fc6353af9",
+  "cdnKeyFile": {"name": "green/cdnkeys/47a40ae43f96f21392005d0f6a3e0bc4"},
+  "definition": "1368af4016741cafb5899e48e8406b02",
   "keyRing": "",
-  "lastModified": "2026-12-14T18:40:27.000Z",
+  "lastModified": "2026-12-16T21:50:07.000Z",
   "path": "tpr/wow",
   "productConfig": {"cdnPath": "", "hash": "0d21f2f209a32c57f8c9b838cb35fd0a"},
   "regions": [

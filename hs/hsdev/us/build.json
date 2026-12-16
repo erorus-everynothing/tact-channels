@@ -3,15 +3,16 @@
   "build": {"name": "Live-DEV-2", "token": "4117c23e-8000-451c-812f-8b0d6d827bf6"},
   "buildKey": "3756871d59bedeb56fec443bdda613ef",
   "cdnKeyFile": {"name": "blue/cdnkeys/009c2b183598a11e1163a69a26588596"},
-  "definition": "e47e4f8ef30683df1696e7ac51683b93",
+  "definition": "a924665140d663209caed1e260895640",
   "keyRing": "",
-  "lastModified": "2026-12-16T16:37:41.000Z",
+  "lastModified": "2026-12-16T18:42:04.000Z",
   "path": "tpr/hsdev/2",
   "productConfig": {"cdnPath": "", "hash": "27cdcb1d6cbb6cd86219ea53fdf61589"},
   "regions": [
-    {"branches": ["kr"], "cdns": "4165a2d10276a6dd6bd4942484280b02"},
-    {"branches": ["us"], "cdns": "b6fb48f95d9ca4d2ac083a8eaaab74e5"},
-    {"branches": ["eu"], "cdns": "87a06f78212104fe1a98f84f0157ff50"}
+    {"branches": ["kr"], "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"},
+    {"branches": ["us"], "cdns": "919646d723f2fff72418101b1223ddb0"},
+    {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"},
+    {"branches": ["cn"], "cdns": "3b1ed235e69dc0bab6b9d3a760e77297"}
   ],
   "versionNumber": 1,
   "versionString": "0.0.0"

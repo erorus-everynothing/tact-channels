@@ -1,10 +1,10 @@
 {
   "path": "blue/",
   "public": {
-    "channel": "9fc16b0bfc76c0dfeadbf16def3acb2c"
+    "channel": "1e7ff7b2c0484a99c1c136a0e326503d"
   },
-  "lastModified": "2026-12-16T16:26:09.000Z",
-  "pointerLastModified": "2026-12-16T16:26:11.000Z",
+  "lastModified": "2026-12-16T16:37:43.000Z",
+  "pointerLastModified": "2026-12-16T16:37:44.000Z",
   "products": {
     "agent": [
       "agent",
@@ -414,6 +414,7 @@
     ],
     "hs": [
       "hsb",
+      "hsdev",
       "hse1",
       "hsrc"
     ],

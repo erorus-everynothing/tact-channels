@@ -1,12 +1,12 @@
 {
   "armadilloKey": "",
-  "build": {"name": "prometheus-2_26_0_0-155905-CN-NEAC", "token": "028e06ad-89ea-4ffb-9386-d45a384cc126"},
-  "buildKey": "6b6ef208128230d699d886d07bc1895b",
+  "build": {"name": "prometheus-2_26_0_1-156318-CN-NEAC", "token": "45546996-f800-46fd-a2bb-c4f46ac18127"},
+  "buildKey": "b98b1623f6bf6d875776ea1aef7a0b89",
   "cdnKeyFile": {"name": "green/cdnkeys/b0b8abcddba4308a8cd47fcc40db3487"},
-  "definition": "d422f4853a23adb92fa92851ae2a41d9",
+  "definition": "562c3b8258b898e95eb75fcbb5484a34",
   "keyRing": "3dabb1bf65a3a797ccc6eff63c51b509",
   "keyRingFile": {"name": "green/keyrings/3dabb1bf65a3a797ccc6eff63c51b509"},
-  "lastModified": "2026-12-10T15:05:17.000Z",
+  "lastModified": "2026-12-17T19:00:27.000Z",
   "path": "tpr/ovw",
   "productConfig": {"cdnPath": "", "hash": "14d469785b47c23da0592db533b757ec"},
   "regions": [
@@ -15,6 +15,6 @@
     {"branches": ["cn"], "cdns": "d5c0cc5cab895e4f2fb3d18722665449"},
     {"branches": ["kr"], "cdns": "83aaca7b9a570cd0f2712174ecbc0e5b"}
   ],
-  "versionNumber": 155905,
-  "versionString": "2.26.0.0.155905N"
+  "versionNumber": 156318,
+  "versionString": "2.26.0.1.156318N"
 }

@@ -1,11 +1,11 @@
 {
   "armadilloKey": "",
-  "build": {"name": "bddb8424d0993ac83695e5fbc687a9a0-5327", "token": "08df80d8-8cd2-487c-9c19-68523bcaeca6"},
-  "buildKey": "a66f4deb935b84e9f62a89bf44c19138",
+  "build": {"name": "f06729268e5b381f1cd47bd7d0c1ad17-5329", "token": "18c8579e-149c-4f4d-8994-6778087c5a44"},
+  "buildKey": "77e799c00378fcf54ae46f2c9ca88708",
   "cdnKeyFile": {"name": "green/cdnkeys/654c41d9311e342acbd1395b83ce34b0"},
-  "definition": "49cc098b53f731e533968e1778494979",
+  "definition": "377bcf1bbe92bcc1a0d02fe4e1bd6f25",
   "keyRing": "",
-  "lastModified": "2026-12-17T18:42:20.000Z",
+  "lastModified": "2026-12-17T19:31:53.000Z",
   "path": "tpr/catalogs",
   "productConfig": {"cdnPath": "", "hash": ""},
   "regions": [
@@ -14,6 +14,6 @@
     {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"},
     {"branches": ["kr"], "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"}
   ],
-  "versionNumber": 430,
-  "versionString": "5327"
+  "versionNumber": 431,
+  "versionString": "5329"
 }

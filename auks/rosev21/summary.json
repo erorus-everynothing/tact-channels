@@ -45,20 +45,23 @@
     {
       "armadilloKey": "",
       "branches": ["us"],
-      "build": {"name": "trunk_30297347_rex_br_br_all_bnet_v21_dev", "token": "13e7d30d-0375-49f2-810b-73172e593b94"},
-      "buildKey": "22f9181d6d3f18827b31d5a95e6c2036",
+      "build": {
+        "name": "trunk_30530793_rex_br_br_season2_5_bnet_v21_dev",
+        "token": "93f9d3c4-345c-4701-9b70-db7f52af1252"
+      },
+      "buildKey": "5a151daef575862c632daeb200efd0c7",
       "cdnKeyFile": {"name": "green/cdnkeys/b01dcca4900f38a7d017b7733cff53bd"},
-      "definition": "c7db5ef9fa7037270b69a773b6bd96fc",
+      "definition": "d6ffdb53edd2eb8ddc8abbaa98bbe680",
       "keyRing": "",
-      "lastModified": "2026-12-16T21:48:40.000Z",
+      "lastModified": "2026-12-17T15:54:10.000Z",
       "path": "tpr/rosevb",
       "productConfig": {"cdnPath": "", "hash": "454c6ab366c8c78aaae28a0a5a48158d"},
       "regions": [
         {"branches": ["us"], "cdns": "ad298166bc8896ec90ad1cff7b693bd5"},
         {"branches": ["eu"], "cdns": "084aea14e8342085ace15de6e8a53b72"}
       ],
-      "versionNumber": 30297347,
-      "versionString": "0.0.0.30297347d"
+      "versionNumber": 30530793,
+      "versionString": "0.0.0.30530793d"
     }
   ],
   "infrastructure": false,

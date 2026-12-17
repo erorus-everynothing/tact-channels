@@ -4,14 +4,14 @@
       "armadilloKey": "",
       "branches": ["eu", "kr", "us"],
       "build": {
-        "name": "16.1.2.119766.dp-oct26dmf.0ace04e82a.Filtered",
-        "token": "ef17c2ff-d659-c904-4ee5-dff3543b6670"
+        "name": "16.1.3.119803.cp-oct26uni.9e5206796a.Filtered",
+        "token": "999063b9-d267-10c7-081e-93b41454cab8"
       },
-      "buildKey": "235667e1501a3fd0655776806f4aa431",
+      "buildKey": "92b774adc5a0eec0914a82adcf25e148",
       "cdnKeyFile": {"name": "green/cdnkeys/71f91ec48e21f1288c4a81a83f3a0e5a"},
-      "definition": "c23f892448f000e1ea974f0c709c164b",
+      "definition": "34ebbcfcf76f43e7f577b54fb81a6a71",
       "keyRing": "",
-      "lastModified": "2026-12-16T21:46:13.000Z",
+      "lastModified": "2026-12-17T19:17:20.000Z",
       "path": "tpr/gryphondev",
       "productConfig": {"cdnPath": "", "hash": "fd7d48825d9d3056739bb3591ed18e96"},
       "regions": [
@@ -19,8 +19,8 @@
         {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"},
         {"branches": ["kr"], "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"}
       ],
-      "versionNumber": 119766,
-      "versionString": "16.1.2.119766"
+      "versionNumber": 119803,
+      "versionString": "16.1.3.119803"
     }
   ],
   "infrastructure": false,

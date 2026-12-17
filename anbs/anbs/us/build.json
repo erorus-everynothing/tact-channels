@@ -1,11 +1,11 @@
 {
   "armadilloKey": "",
-  "build": {"name": "3935504_513_prod_row", "token": "1a59d8c1-8e64-437f-afc5-01900d2a84cc"},
-  "buildKey": "19109e4d4ab7895439562a8a12cafd55",
+  "build": {"name": "4055995_521_prod_row", "token": "0fb1acdf-caac-4b3e-aa28-a6301733e367"},
+  "buildKey": "95f0fe93cd92751fa651a265da71eb8d",
   "cdnKeyFile": {"name": "green/cdnkeys/a73d0c658f951b7f9b23b5174e0c7492"},
-  "definition": "52b0ca15689bb7d0d8649ff025cac5c2",
+  "definition": "b5a617ff17c8f15b59d68b0b34fbbaac",
   "keyRing": "",
-  "lastModified": "2026-12-16T21:43:51.000Z",
+  "lastModified": "2026-12-17T08:08:00.000Z",
   "path": "tpr/anbs",
   "productConfig": {"cdnPath": "", "hash": "3e517440aea0d79fb43fda0e69719488"},
   "regions": [
@@ -13,6 +13,6 @@
     {"branches": ["kr"], "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"},
     {"branches": ["tw", "us"], "cdns": "919646d723f2fff72418101b1223ddb0"}
   ],
-  "versionNumber": 3935504,
-  "versionString": "5.1.3.3935504"
+  "versionNumber": 4055995,
+  "versionString": "5.2.1.4055995"
 }

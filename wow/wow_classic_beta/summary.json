@@ -3,12 +3,12 @@
     {
       "armadilloKey": "",
       "branches": ["eu", "kr", "tw", "us"],
-      "build": {"name": "WOW-71347patch1.60.2_PTR", "token": "e4c1e3a5-2aa0-4667-a087-65c7c095442c"},
-      "buildKey": "98ba3fcec234f806d9f5cf631c85dd4f",
+      "build": {"name": "WOW-71567patch1.60.2_PTR", "token": "572efbba-d9c6-4372-b364-7e00249df49c"},
+      "buildKey": "9014e1bae2db2fbab584501f1ad5e600",
       "cdnKeyFile": {"name": "green/cdnkeys/f8ef49c8a3469ab6ca05997e7170937e"},
-      "definition": "f8c145b785650987222319add99b162f",
+      "definition": "b5c49979dbe5c8806db0d2913da482a3",
       "keyRing": "",
-      "lastModified": "2026-12-16T21:50:01.000Z",
+      "lastModified": "2026-12-19T00:46:30.000Z",
       "path": "tpr/wow",
       "productConfig": {"cdnPath": "", "hash": "108527c1edc1b0ec132f0ef952109762"},
       "regions": [
@@ -17,8 +17,8 @@
         {"branches": ["cn"], "cdns": "3cc07b8abb8ad2f7349e2613d7fdad94"},
         {"branches": ["kr"], "cdns": "8967c799fa1e344e1b8dfe8d95e517fe"}
       ],
-      "versionNumber": 71347,
-      "versionString": "1.60.2.71347"
+      "versionNumber": 71567,
+      "versionString": "1.60.2.71567"
     }
   ],
   "infrastructure": false,

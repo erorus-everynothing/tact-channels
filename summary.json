@@ -1,10 +1,10 @@
 {
   "path": "green/",
   "public": {
-    "channel": "a9d5d2b3c8615a165242dd0e4144c19b"
+    "channel": "c100e5211d9abc14c110d733979e8576"
   },
-  "lastModified": "2026-12-21T21:39:46.000Z",
-  "pointerLastModified": "2026-12-21T21:39:47.000Z",
+  "lastModified": "2026-12-21T22:20:27.000Z",
+  "pointerLastModified": "2026-12-21T22:20:28.000Z",
   "products": {
     "agent": [
       "agent",
@@ -355,7 +355,6 @@
       "fenris",
       "fenrisdev",
       "fenrisdev2",
-      "fenrise",
       "fenrise2",
       "fenristest",
       "fenrisvendor",

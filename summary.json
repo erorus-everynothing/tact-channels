@@ -1,10 +1,10 @@
 {
   "path": "green/",
   "public": {
-    "channel": "bb8d6184344949d9ad04b1258b2384e0"
+    "channel": "b96634e23181489ed3a883abff9076a9"
   },
-  "lastModified": "2026-12-22T20:35:11.000Z",
-  "pointerLastModified": "2026-12-22T20:35:13.000Z",
+  "lastModified": "2026-12-22T20:38:34.000Z",
+  "pointerLastModified": "2026-12-22T20:38:35.000Z",
   "products": {
     "agent": [
       "agent",

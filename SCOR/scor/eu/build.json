@@ -1,11 +1,11 @@
 {
   "armadilloKey": "",
-  "build": {"name": "SeaOfThieves_2.154.5749.0", "token": "a7c9c1b6-939d-480d-a37a-bbc72962f470"},
-  "buildKey": "8b695b6bf0a113add6764d6e0ba5721a",
+  "build": {"name": "SeaOfThieves_2.154.6570.0", "token": "9e90912b-d515-422a-baaa-20db7226a6b2"},
+  "buildKey": "a46372bad527a1c4a4e04f57f0131aa8",
   "cdnKeyFile": {"name": "green/cdnkeys/7c381fdd581a16cbe2898ffb443d8e6e"},
-  "definition": "92dc4db582db03fdc9fa2b89b5d35596",
+  "definition": "81a9285cd30b9d29f578afd11ff10137",
   "keyRing": "",
-  "lastModified": "2026-12-17T10:05:31.000Z",
+  "lastModified": "2026-12-23T10:04:30.000Z",
   "path": "tpr/scor",
   "productConfig": {"cdnPath": "", "hash": "cf6268b7831df0e1c2cf7149f9d5ee00"},
   "regions": [
@@ -13,6 +13,6 @@
     {"branches": ["kr"], "cdns": "04bd82b9b6322af0d25fc9bc1ffd1df2"},
     {"branches": ["eu"], "cdns": "287b8918c145665428c6f714cdc6e3bd"}
   ],
-  "versionNumber": 1545749,
-  "versionString": "2.154.5749.0"
+  "versionNumber": 1546570,
+  "versionString": "2.154.6570.0"
 }

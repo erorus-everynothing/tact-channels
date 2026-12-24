@@ -3,17 +3,17 @@
     {
       "armadilloKey": "",
       "branches": ["eu", "us"],
-      "build": {"name": "4075024_520_dev_tact_row", "token": "04ddfe9b-9f87-4458-b566-1b157898be3a"},
-      "buildKey": "7613c67ebc3d197f2336cc32621217f0",
+      "build": {"name": "4091076_520_dev_tact_row", "token": "cdef5b1b-97e1-4b73-ad2e-1ee8ca73254d"},
+      "buildKey": "f05a7ced131a3247ac88c4275ffb1c07",
       "cdnKeyFile": {"name": "green/cdnkeys/e5ba99441ac6a601707b2df618a9110a"},
-      "definition": "84c434908dc2e24e54da042f4012ffbf",
+      "definition": "5006c003cf04ae1a63fa5ceaa2fec8bb",
       "keyRing": "",
-      "lastModified": "2026-12-22T01:59:10.000Z",
+      "lastModified": "2026-12-24T11:12:29.000Z",
       "path": "tpr/anbsdev",
       "productConfig": {"cdnPath": "", "hash": "a27720069328eaf95569fe3f4c5a02fa"},
       "regions": [{"branches": ["eu", "us"], "cdns": "b6fb48f95d9ca4d2ac083a8eaaab74e5"}],
-      "versionNumber": 4075024,
-      "versionString": "5.2.0.4075024"
+      "versionNumber": 4091076,
+      "versionString": "5.2.0.4091076"
     }
   ],
   "infrastructure": false,
